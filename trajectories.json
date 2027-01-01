@@ -1,0 +1,1586 @@
+{
+ "two-level": {
+  "overview": "The simplest way to understand a large unitary is to undo it. Rotate two levels at a time until the matrix becomes the identity, and read the rotations backwards. This proves that small operations are enough. It also shows the price, since a general matrix needs about N²/2 rotations.",
+  "steps": [
+   {
+    "year": 1994,
+    "paper": "reck1994",
+    "ref": null,
+    "stage": "origin",
+    "text": "Reck and colleagues turn elimination into a triangular network of beam splitters.",
+    "status": "established"
+   },
+   {
+    "year": 1995,
+    "paper": "barenco1995",
+    "ref": null,
+    "stage": "development",
+    "text": "Two-level factors are compiled into gates on qubits, which proves that one-qubit gates and the controlled-NOT are universal.",
+    "status": "established"
+   },
+   {
+    "year": 2016,
+    "paper": "clements2016",
+    "ref": null,
+    "stage": "current",
+    "text": "A rectangular mesh halves the optical depth and balances the losses.",
+    "status": "established"
+   }
+  ],
+  "outlook": "A criterion that finds the elimination order with the fewest factors would make the method useful for structured unitaries."
+ },
+ "cosine-sine": {
+  "overview": "Cut the matrix into four blocks, according to the value of the first qubit. The singular values of the blocks are cosines and sines of the same angles, so the four blocks can be diagonalised together. What remains is a set of unitaries on one qubit fewer, and the procedure repeats.",
+  "steps": [
+   {
+    "year": 1994,
+    "paper": "paige1994",
+    "ref": null,
+    "stage": "precursor",
+    "text": "The decomposition has a long history in numerical linear algebra.",
+    "status": null
+   },
+   {
+    "year": 2004,
+    "paper": "mottonen2004",
+    "ref": null,
+    "stage": "origin",
+    "text": "Möttönen and colleagues turn it into circuits for general gates.",
+    "status": "partial"
+   },
+   {
+    "year": 2004,
+    "paper": "shende2006",
+    "ref": null,
+    "stage": "development",
+    "text": "The quantum Shannon decomposition comes within a factor of two of the lower bound.",
+    "status": "partial"
+   },
+   {
+    "year": 2024,
+    "paper": "blockzxz2024",
+    "ref": null,
+    "stage": "current",
+    "text": "The block ZXZ form improves the leading constant for the first time in many years.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A method that reaches a constant of 1/4, or a proof that recursion cannot, would settle the question."
+ },
+ "two-qubit-canonical": {
+  "overview": "Two qubits are special, because SU(2) × SU(2) sits inside SU(4) as the rotations of a four-dimensional real space. In the basis of Bell states, local gates are real orthogonal matrices, and the canonical form becomes a diagonalisation.",
+  "steps": [
+   {
+    "year": 2000,
+    "paper": "khaneja2001",
+    "ref": null,
+    "stage": "development",
+    "text": "Khaneja and Glaser place it in a family of Cartan decompositions for any number of qubits.",
+    "status": "established"
+   },
+   {
+    "year": 2001,
+    "paper": "kraus2001",
+    "ref": null,
+    "stage": "origin",
+    "text": "Kraus and Cirac give the canonical form and use it to find how much entanglement a gate can create.",
+    "status": "established"
+   },
+   {
+    "year": 2003,
+    "paper": "zhang2003",
+    "ref": null,
+    "stage": "development",
+    "text": "The parameters are drawn as points of a tetrahedron.",
+    "status": "established"
+   },
+   {
+    "year": 2026,
+    "paper": "kakclass2026",
+    "ref": null,
+    "stage": "current",
+    "text": "A preprint separates two notions of equivalence that had been treated as one.",
+    "status": "established"
+   }
+  ],
+  "outlook": "A short account of the form with all its symmetries, checked by computer, would end the disagreements."
+ },
+ "recursive-cartan": {
+  "overview": "Many ways to factor a matrix look unrelated: eigenvalues, singular values, cosine and sine. Lie theory shows that they are cases of one theorem. Each comes from a symmetry of the group that squares to the identity.",
+  "steps": [
+   {
+    "year": 2000,
+    "paper": "khaneja2001",
+    "ref": null,
+    "stage": "origin",
+    "text": "Khaneja and Glaser decompose SU(2ⁿ) step by step.",
+    "status": "partial"
+   },
+   {
+    "year": 2022,
+    "paper": "kokcu2021",
+    "ref": null,
+    "stage": "development",
+    "text": "The same tool gives circuits of fixed depth for the time evolution of some models.",
+    "status": "partial"
+   },
+   {
+    "year": 2023,
+    "paper": "mansky2022",
+    "ref": null,
+    "stage": "development",
+    "text": "Mansky and colleagues derive explicit circuits with about (21/16)·4ⁿ controlled-NOT gates.",
+    "status": "partial"
+   },
+   {
+    "year": 2025,
+    "paper": "recursive2025",
+    "ref": null,
+    "stage": "current",
+    "text": "The main methods are shown to coincide, and new recursions are added.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A table of all recursions with their gate counts would show whether any path is better than the known one."
+ },
+ "sinkhorn-form": {
+  "overview": "A matrix with positive entries can be scaled until all its rows and columns sum to one. For unitary matrices the scaling factors must be phases, and it is far from clear that enough phases exist. The proof that they do comes from geometry: two particular tori in projective space cannot be moved apart.",
+  "steps": [
+   {
+    "year": 2015,
+    "paper": "idel2015",
+    "ref": null,
+    "stage": "origin",
+    "text": "Existence is proved for every unitary with symplectic topology.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A convergent algorithm would turn an existence theorem into a tool."
+ },
+ "multi-controlled": {
+  "overview": "The controlled operation is how a quantum program asks a question. With one control it is cheap. With many, the circuit has to compute whether all controls are set and then forget that it did so. The cost of remembering and forgetting is what the counts measure.",
+  "steps": [
+   {
+    "year": 1982,
+    "paper": "fredkin1982",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Reversible logic is built from controlled operations.",
+    "status": null
+   },
+   {
+    "year": 1995,
+    "paper": "barenco1995",
+    "ref": null,
+    "stage": "origin",
+    "text": "The first systematic constructions and counts appear.",
+    "status": "partial"
+   },
+   {
+    "year": 2013,
+    "paper": "gosset2014",
+    "ref": null,
+    "stage": "development",
+    "text": "A search proves that seven T gates are needed for Toffoli.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "ccz2026",
+    "ref": null,
+    "stage": "development",
+    "text": "An algebraic bound settles parallel CCZ gates in a restricted model.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "mctdepth2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Teleportation gives a single layer of Toffoli gates at the cost of ancillas.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A lower bound that grows with the number of controls and allows measurement would be new."
+ },
+ "polynomial-blocks": {
+  "overview": "A block of a unitary can be any matrix that is not too large. Here a unitary is not the target of a decomposition but its material. By the cosine-sine decomposition, the block and its surroundings split into many two-dimensional rotations, and one sequence of phases acts on all of them at once.",
+  "steps": [
+   {
+    "year": 2019,
+    "paper": "gilyen2018",
+    "ref": null,
+    "stage": "origin",
+    "text": "Singular value transformation unifies many algorithms.",
+    "status": "established"
+   },
+   {
+    "year": 2025,
+    "paper": "qspst2025",
+    "ref": null,
+    "stage": "development",
+    "text": "A preprint proves a version of the Solovay-Kitaev theorem for such sequences.",
+    "status": "established"
+   },
+   {
+    "year": 2026,
+    "paper": "blockflat2026",
+    "ref": null,
+    "stage": "current",
+    "text": "The method is turned back on synthesis, to build a general unitary with fewer T gates.",
+    "status": "established"
+   }
+  ],
+  "outlook": "A theory of several variables with the same completeness would open the method to more problems."
+ },
+ "product-formulas": {
+  "overview": "Simulating nature means building exp(−iHt) from the terms of H. If the terms commuted, the product would be exact. The failure to commute is measured by the Lie bracket, so the same algebra decides both the error of an approximate product and the existence of an exact one.",
+  "steps": [
+   {
+    "year": 2019,
+    "paper": "childs2021",
+    "ref": null,
+    "stage": "development",
+    "text": "The error of product formulas is expressed through commutators.",
+    "status": "partial"
+   },
+   {
+    "year": 2022,
+    "paper": "kokcu2021",
+    "ref": null,
+    "stage": "origin",
+    "text": "Exact circuits of fixed depth are found for models with small Lie algebras.",
+    "status": "partial"
+   },
+   {
+    "year": 2025,
+    "paper": "recursive2025",
+    "ref": null,
+    "stage": "current",
+    "text": "Numerical tools for all classical Cartan decompositions make such exact circuits easier to find.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A single criterion that covers both the exact and the approximate case would join the two lines of work."
+ },
+ "generic-universality": {
+  "overview": "Classical logic needs carefully chosen gates. Quantum logic is more forgiving. A gate with irrational angles, repeated, comes close to a continuous family of gates, and two such families that do not commute generate new directions until the whole group is filled.",
+  "steps": [
+   {
+    "year": 1951,
+    "paper": "kuranishi1951",
+    "ref": null,
+    "stage": "precursor",
+    "text": "A few elements of a Lie group can generate a dense subgroup.",
+    "status": null
+   },
+   {
+    "year": 1995,
+    "paper": "divincenzo1995",
+    "ref": null,
+    "stage": "origin",
+    "text": "Gates on two qubits are shown to suffice.",
+    "status": "established"
+   },
+   {
+    "year": 1995,
+    "paper": "barenco1995",
+    "ref": null,
+    "stage": "development",
+    "text": "One-qubit gates and the controlled-NOT generate all unitaries exactly.",
+    "status": "established"
+   },
+   {
+    "year": 1995,
+    "paper": "deutsch1995",
+    "ref": null,
+    "stage": "development",
+    "text": "Almost all two-qubit gates are universal.",
+    "status": "established"
+   },
+   {
+    "year": 1995,
+    "paper": "lloyd1995",
+    "ref": null,
+    "stage": "current",
+    "text": "The same conclusion is reached for gates with two or more inputs.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The open side is quantitative: how fast a typical gate fills the group."
+ },
+ "entangling-criterion": {
+  "overview": "What must a gate do to be useful? It must take some product state to an entangled one. The theorem says that this weakest possible condition is already enough. There is no family of gates that entangle but fail to be universal.",
+  "steps": [
+   {
+    "year": 2000,
+    "paper": "zanardi2000",
+    "ref": null,
+    "stage": "precursor",
+    "text": "The entangling power of a gate is defined as an average over product states.",
+    "status": null
+   },
+   {
+    "year": 2001,
+    "paper": "brylinski2002",
+    "ref": null,
+    "stage": "origin",
+    "text": "The criterion is proved for any dimension.",
+    "status": "established"
+   },
+   {
+    "year": 2003,
+    "paper": "zhang2003",
+    "ref": null,
+    "stage": "current",
+    "text": "For qubits, the geometry of gates shows how many uses of a gate are needed for a target.",
+    "status": "established"
+   }
+  ],
+  "outlook": "A version with explicit counts would make the criterion quantitative."
+ },
+ "deciding-universality": {
+  "overview": "A finite set of gates generates a group. Its closure is either everything or a smaller closed group. To prove universality one has to exclude every smaller group, both the continuous ones and the finite ones. Symmetry excludes the first kind, and a gate close to the identity excludes the second.",
+  "steps": [
+   {
+    "year": 1972,
+    "paper": "jurdjevic1972",
+    "ref": null,
+    "stage": "precursor",
+    "text": "For continuous controls the Lie algebra decides the question.",
+    "status": null
+   },
+   {
+    "year": 2006,
+    "paper": "ivanyos2006",
+    "ref": null,
+    "stage": "origin",
+    "text": "The number of qudits to examine is bounded.",
+    "status": "partial"
+   },
+   {
+    "year": 2017,
+    "paper": "sawicki2017",
+    "ref": null,
+    "stage": "current",
+    "text": "A finite algorithm decides the case of one qudit.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A test that runs in polynomial time in the size of the matrices, with proofs, would be a practical advance."
+ },
+ "gate-set-classification": {
+  "overview": "Emil Post found all families of classical logic gates in the 1940s. The quantum question has the same form, but the families are continuous as well as discrete. A full answer would list every kind of limited quantum computer that a choice of gates can produce.",
+  "steps": [
+   {
+    "year": 1982,
+    "paper": "fredkin1982",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Reversible gates are studied as a model of computation.",
+    "status": null
+   },
+   {
+    "year": 2015,
+    "paper": "aaronson2015",
+    "ref": null,
+    "stage": "origin",
+    "text": "The classical reversible case is solved.",
+    "status": "partial"
+   },
+   {
+    "year": 2024,
+    "paper": "aguilar2024",
+    "ref": null,
+    "stage": "current",
+    "text": "The Lie algebras generated by Pauli operators are classified, which settles one continuous family.",
+    "status": "open"
+   }
+  ],
+  "outlook": "A classification for one more natural family, such as diagonal gates or gates with real entries, would extend the picture."
+ },
+ "matchgates": {
+  "overview": "The unitary group on n qubits has exponential dimension. Matchgates stay within a subgroup of dimension about 2n², which acts on the fermion operators by rotation. A computation is easy to follow when it never leaves a small group.",
+  "steps": [
+   {
+    "year": 2002,
+    "paper": "terhal2002",
+    "ref": null,
+    "stage": "origin",
+    "text": "Valiant's simulable circuits are explained by free fermions.",
+    "status": "established"
+   },
+   {
+    "year": 2008,
+    "paper": "jozsa2008",
+    "ref": null,
+    "stage": "development",
+    "text": "The boundary with universal computation is located at the exchange of qubits.",
+    "status": "established"
+   },
+   {
+    "year": 2024,
+    "paper": "aguilar2024",
+    "ref": null,
+    "stage": "current",
+    "text": "Among algebras generated by Pauli operators, the free-fermion family is shown to be the only small one.",
+    "status": "established"
+   }
+  ],
+  "outlook": "A proof that small groups with useful dynamics always come from free particles would explain the special place of this example."
+ },
+ "symmetric-universality": {
+  "overview": "Suppose that energy or charge is conserved and that every gate must conserve it. It seems natural that small gates still build every allowed operation, as they do without the restriction. They do not. Local gates fix certain relations among the phases of the different charge sectors, and no sequence can change them.",
+  "steps": [
+   {
+    "year": 1995,
+    "paper": "divincenzo1995",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Without symmetry, two-qubit gates generate every unitary.",
+    "status": null
+   },
+   {
+    "year": 2020,
+    "paper": "marvian2022",
+    "ref": null,
+    "stage": "origin",
+    "text": "The analogous statement with symmetry is shown to be false.",
+    "status": "refuted"
+   },
+   {
+    "year": 2022,
+    "paper": "exchange2022",
+    "ref": null,
+    "stage": "development",
+    "text": "Two ancilla qubits remove the obstruction for rotations.",
+    "status": "refuted"
+   },
+   {
+    "year": 2024,
+    "paper": "superop2024",
+    "ref": null,
+    "stage": "current",
+    "text": "The obstructions are explained by conserved superoperators.",
+    "status": "refuted"
+   }
+  ],
+  "outlook": "A complete list of obstructions for all compact symmetry groups would close the subject."
+ },
+ "transversal-gates": {
+  "overview": "The safest gates are the ones that touch each particle once. It would be ideal if they were enough. The proof that they are not is a statement about Lie groups: a continuous family of transversal gates would have generators that act on single particles, and the code would see them as errors.",
+  "steps": [
+   {
+    "year": 2005,
+    "paper": "bravyi2005",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Magic states make Clifford gates universal.",
+    "status": null
+   },
+   {
+    "year": 2009,
+    "paper": "eastin2009",
+    "ref": null,
+    "stage": "origin",
+    "text": "Universal transversal gate sets are proved impossible.",
+    "status": "refuted"
+   }
+  ],
+  "outlook": "Sharp bounds for approximate codes would show how much is lost by asking for almost all gates."
+ },
+ "solovay-kitaev": {
+  "overview": "A finite set of gates can never produce every unitary, only come close. The question is how the cost grows with the accuracy demanded. The theorem answers that the growth is slow, whatever the gates. The idea is to correct an approximation by commutators, whose errors are products of small numbers.",
+  "steps": [
+   {
+    "year": 1997,
+    "paper": "kitaev1997",
+    "ref": null,
+    "stage": "origin",
+    "text": "Kitaev publishes the approximation result.",
+    "status": "partial"
+   },
+   {
+    "year": 2005,
+    "paper": "dawson2006",
+    "ref": null,
+    "stage": "development",
+    "text": "Dawson and Nielsen present the algorithm in a form that is widely used.",
+    "status": "partial"
+   },
+   {
+    "year": 2023,
+    "paper": "kuperberg2023",
+    "ref": null,
+    "stage": "current",
+    "text": "The exponent falls from just above 3 to about 1.44.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "An efficient algorithm with power 1 for one gate set without special number theory would be a breakthrough."
+ },
+ "spectral-gap": {
+  "overview": "Multiply random gates from the set and watch how the product spreads over the group. If each step removes a fixed fraction of the unevenness, short words are already everywhere. This is a question about the spectrum of an operator, and for most gate sets the answer rests on number theory.",
+  "steps": [
+   {
+    "year": 1986,
+    "paper": "lps1986",
+    "ref": null,
+    "stage": "origin",
+    "text": "Number theory gives sets of rotations with the best possible gap.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2002,
+    "paper": "harrow2002",
+    "ref": null,
+    "stage": "development",
+    "text": "A gap is shown to imply approximations of length proportional to log(1/ε).",
+    "status": "conjectured"
+   },
+   {
+    "year": 2011,
+    "paper": "bourgain2012",
+    "ref": null,
+    "stage": "development",
+    "text": "The gap is proved for algebraic entries in every dimension.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2013,
+    "paper": "varju2013",
+    "ref": null,
+    "stage": "current",
+    "text": "General sets satisfy weaker estimates without a proved gap.",
+    "status": "conjectured"
+   }
+  ],
+  "outlook": "A single universal set without a gap would refute the conjecture. A proof for almost every set would cover most practical cases."
+ },
+ "inverse-free": {
+  "overview": "In a dense group every inverse can be approximated by repeating a gate many times, but this is far too slow. The question whether inverses are needed was open for about two decades. The answer uses the symmetry of the Pauli group in place of exact inverses.",
+  "steps": [
+   {
+    "year": 2005,
+    "paper": "dawson2006",
+    "ref": null,
+    "stage": "precursor",
+    "text": "The standard algorithm assumes that inverses are available.",
+    "status": null
+   },
+   {
+    "year": 2021,
+    "paper": "invfree2021",
+    "ref": null,
+    "stage": "origin",
+    "text": "The first efficient algorithm without inverses appears.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "invfree2026",
+    "ref": null,
+    "stage": "current",
+    "text": "The exponent is improved in special and general cases.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Matching the exponent known for sets with inverses would show that inverses do not matter."
+ },
+ "clifford-t-exact": {
+  "overview": "Multiplying gates multiplies and adds their entries, so every circuit has entries in the ring generated by those of the gates. The surprise is the converse: nothing else is required. A question about circuits becomes a question about arithmetic.",
+  "steps": [
+   {
+    "year": 2013,
+    "paper": "kliuchnikov2013",
+    "ref": null,
+    "stage": "origin",
+    "text": "The one-qubit case is proved and the general case conjectured.",
+    "status": "established"
+   },
+   {
+    "year": 2013,
+    "paper": "giles2013",
+    "ref": null,
+    "stage": "development",
+    "text": "The conjecture is proved, with one ancilla.",
+    "status": "established"
+   },
+   {
+    "year": 2020,
+    "paper": "amy2020",
+    "ref": null,
+    "stage": "current",
+    "text": "Smaller rings are matched with other universal gate sets.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Similar theorems for further rings would show which gate sets have an arithmetic description."
+ },
+ "optimal-single-qubit": {
+  "overview": "For special gate sets the exponent in the Solovay-Kitaev theorem is 1, and the constant can be computed. The products of such gates correspond to integer points on spheres in four dimensions. Approximating a gate means finding an integer point in a small region, a problem studied since the nineteenth century.",
+  "steps": [
+   {
+    "year": 1986,
+    "paper": "lps1986",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Quaternions with integer entries give evenly spread rotations.",
+    "status": null
+   },
+   {
+    "year": 2012,
+    "paper": "selinger2015",
+    "ref": null,
+    "stage": "origin",
+    "text": "Clifford+T approximation reaches length proportional to log(1/ε).",
+    "status": "partial"
+   },
+   {
+    "year": 2014,
+    "paper": "ross2016",
+    "ref": null,
+    "stage": "development",
+    "text": "Shortest circuits are found for z-rotations.",
+    "status": "partial"
+   },
+   {
+    "year": 2015,
+    "paper": "kliuchnikov2015",
+    "ref": null,
+    "stage": "development",
+    "text": "The method extends to many gate sets that come from quaternion algebras.",
+    "status": "partial"
+   },
+   {
+    "year": 2018,
+    "paper": "parzanchevski2018",
+    "ref": null,
+    "stage": "development",
+    "text": "Gate sets with optimal covering are built from the Platonic symmetry groups.",
+    "status": "partial"
+   },
+   {
+    "year": 2025,
+    "paper": "morisaki2025",
+    "ref": null,
+    "stage": "current",
+    "text": "The minimum T-count is found for general one-qubit gates.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "The two-qubit case has no comparable theory and would be the next real step."
+ },
+ "randomised-synthesis": {
+  "overview": "A circuit that misses its target always misses in the same direction, and such errors add up. If the circuit is chosen at random among several that miss in different directions, the errors cancel on average. Randomness turns a systematic error into a much smaller noise.",
+  "steps": [
+   {
+    "year": 2015,
+    "paper": "bocharov2015",
+    "ref": null,
+    "stage": "origin",
+    "text": "Measurement and repetition beat the bound for fixed circuits.",
+    "status": "partial"
+   },
+   {
+    "year": 2016,
+    "paper": "hastings2017",
+    "ref": null,
+    "stage": "development",
+    "text": "The same effect is found independently.",
+    "status": "partial"
+   },
+   {
+    "year": 2017,
+    "paper": "campbell2017",
+    "ref": null,
+    "stage": "development",
+    "text": "Mixing is shown to square the error.",
+    "status": "partial"
+   },
+   {
+    "year": 2023,
+    "paper": "kliuchnikov2023",
+    "ref": null,
+    "stage": "current",
+    "text": "Mixing, fallback and magnitude approximation are combined.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Matching upper and lower bounds for one gate set would settle the constant."
+ },
+ "catalysts": {
+  "overview": "A catalyst takes part in a reaction and comes out unchanged. A quantum state can do the same for a gate. The state stores the hard part of a rotation, lends it to the circuit, and is returned intact for the next use.",
+  "steps": [
+   {
+    "year": 2020,
+    "paper": "beverland2020",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Lower bounds are proved for tasks that borrow resource states.",
+    "status": null
+   },
+   {
+    "year": 2026,
+    "paper": "catalyst2026",
+    "ref": null,
+    "stage": "origin",
+    "text": "Three catalyst qubits roughly halve the cost of rotations.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "growth2026",
+    "ref": null,
+    "stage": "development",
+    "text": "The gain is related to the growth rate of the group generated with the catalyst.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "thetacache2026",
+    "ref": null,
+    "stage": "current",
+    "text": "A catalyst for each angle is claimed to break the logarithmic scaling.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "An independent check of the lower and upper bounds, with errors in the catalyst included, is needed first."
+ },
+ "cnot-count": {
+  "overview": "The simplest lower bound is a count of dimensions. A circuit with too few adjustable angles cannot cover the whole group. The bound uses nothing about quantum mechanics beyond the size of the space, yet no better one is known in general.",
+  "steps": [
+   {
+    "year": 1995,
+    "paper": "barenco1995",
+    "ref": null,
+    "stage": "origin",
+    "text": "The first counts of gates for general unitaries are given.",
+    "status": "partial"
+   },
+   {
+    "year": 1995,
+    "paper": "knill1995",
+    "ref": null,
+    "stage": "development",
+    "text": "Counting shows that almost all unitaries need exponentially many gates, even approximately.",
+    "status": "partial"
+   },
+   {
+    "year": 2004,
+    "paper": "shende2004",
+    "ref": null,
+    "stage": "development",
+    "text": "The bound is sharp for two qubits.",
+    "status": "partial"
+   },
+   {
+    "year": 2004,
+    "paper": "shende2006",
+    "ref": null,
+    "stage": "development",
+    "text": "The Shannon decomposition comes within a factor of two for all n.",
+    "status": "partial"
+   },
+   {
+    "year": 2024,
+    "paper": "blockzxz2024",
+    "ref": null,
+    "stage": "current",
+    "text": "The constant improves to 22/48.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A reason why dimension counting should fail to be sharp, or a proof that it is sharp for all n, would be a real change."
+ },
+ "three-qubit-cnots": {
+  "overview": "For two qubits the canonical form gives the shortest circuit directly. For three there is no such form. The new argument is indirect: it treats the circuit as a map from angles to unitaries and shows, by a degree modulo two, that the map must cover the whole group.",
+  "steps": [
+   {
+    "year": 2004,
+    "paper": "vidal2004x",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Three gates are shown to be enough for two qubits.",
+    "status": null
+   },
+   {
+    "year": 2004,
+    "paper": "vatan2004",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Optimal two-qubit circuits are found independently.",
+    "status": null
+   },
+   {
+    "year": 2004,
+    "paper": "shende2006",
+    "ref": null,
+    "stage": "origin",
+    "text": "The general method gives 20 gates for three qubits.",
+    "status": "open"
+   },
+   {
+    "year": 2024,
+    "paper": "blockzxz2024",
+    "ref": null,
+    "stage": "development",
+    "text": "The count falls to 19.",
+    "status": "open"
+   },
+   {
+    "year": 2026,
+    "paper": "pswap2026",
+    "ref": null,
+    "stage": "development",
+    "text": "Eight steps suffice with simultaneous couplings.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "threeq2026",
+    "ref": null,
+    "stage": "current",
+    "text": "An algorithm with 16 gates is given, and the 14-gate argument is generalised.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "A constructive proof with 14 gates would end the search for three qubits."
+ },
+ "depth-ancillas": {
+  "overview": "A general unitary needs an exponential number of gates. Must they be done one after another? For classical functions the answer is no: any function can be computed in small depth with enough hardware. The quantum case was open because intermediate results have to be erased coherently.",
+  "steps": [
+   {
+    "year": 2021,
+    "paper": "sun2023",
+    "ref": null,
+    "stage": "origin",
+    "text": "Depth is traded against ancillas, with matching bounds in a wide range.",
+    "status": "partial"
+   },
+   {
+    "year": 2021,
+    "paper": "rosenthal2021",
+    "ref": null,
+    "stage": "development",
+    "text": "Grover search gives depth about 2^(n/2).",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "allconst2026",
+    "ref": null,
+    "stage": "development",
+    "text": "Linear depth is announced, through a link with private information retrieval.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "exactopt2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Size O(4ⁿ) and depth O(n + 4ⁿ/(n+m)) with m ancillas are claimed together.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "Independent proofs, and the constants for small n, would show whether the results matter in practice."
+ },
+ "t-count-unitaries": {
+  "overview": "In a fault-tolerant computer Clifford gates are cheap and T gates are expensive. Counting parameters suggests that about 2ⁿ T gates could be enough for a unitary with 4ⁿ parameters, because lookup tables reuse the same gates many times. Nobody has reached this number.",
+  "steps": [
+   {
+    "year": 2018,
+    "paper": "low2024",
+    "ref": null,
+    "stage": "origin",
+    "text": "Idle qubits are used to reduce T gates for states and unitaries.",
+    "status": "open"
+   },
+   {
+    "year": 2024,
+    "paper": "gosset2024",
+    "ref": null,
+    "stage": "development",
+    "text": "The optimal count is found for states and diagonal unitaries.",
+    "status": "open"
+   },
+   {
+    "year": 2025,
+    "paper": "tan2025",
+    "ref": null,
+    "stage": "development",
+    "text": "The exponent for unitaries falls to 4n/3.",
+    "status": "open"
+   },
+   {
+    "year": 2026,
+    "paper": "nearcliff2026",
+    "ref": null,
+    "stage": "development",
+    "text": "Unitaries near the Clifford group are shown to be cheaper.",
+    "status": "open"
+   },
+   {
+    "year": 2026,
+    "paper": "blockflat2026",
+    "ref": null,
+    "stage": "current",
+    "text": "The exponent falls to 5n/4 by treating the unitary as one block.",
+    "status": "open"
+   }
+  ],
+  "outlook": "An algorithm with exponent n, or any lower bound above it, would answer the question."
+ },
+ "unitary-synthesis-problem": {
+  "overview": "To prepare a state, a circuit can look up the amplitudes one by one. To apply a unitary it must also forget which input it was given. The question asks whether this difficulty can always be moved into a classical function. If so, a unitary is never harder than the hardest function needed to describe it.",
+  "steps": [
+   {
+    "year": 2007,
+    "paper": "aaronson2007",
+    "ref": null,
+    "stage": "origin",
+    "text": "The question is raised.",
+    "status": "open"
+   },
+   {
+    "year": 2023,
+    "paper": "lombardi2024",
+    "ref": null,
+    "stage": "development",
+    "text": "One query is proved insufficient, with consequences for quantum cryptography.",
+    "status": "open"
+   },
+   {
+    "year": 2026,
+    "paper": "oneq2026",
+    "ref": null,
+    "stage": "development",
+    "text": "Explicit unitaries separate one query from two.",
+    "status": "open"
+   },
+   {
+    "year": 2026,
+    "paper": "randomoracle2026",
+    "ref": null,
+    "stage": "evidence",
+    "text": "A random oracle is shown to be useless for random unitaries.",
+    "status": "open"
+   },
+   {
+    "year": 2026,
+    "paper": "openai2026",
+    "ref": null,
+    "stage": "development",
+    "text": "A manuscript claims polynomial-size circuits for constant error.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "linearq2026",
+    "ref": null,
+    "stage": "current",
+    "text": "A scheme with linearly many queries and a computable oracle is presented.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "A check of either proof by an independent group would settle the main question."
+ },
+ "unitary-complexity": {
+  "overview": "Standard complexity theory asks how hard it is to answer yes or no. Many quantum tasks have no such answer: decode this radiation, compress this state, open this commitment. Their inputs are quantum and cannot be copied. A theory of their difficulty has to treat the unitary itself as the problem.",
+  "steps": [
+   {
+    "year": 2023,
+    "paper": "bostanci2023",
+    "ref": null,
+    "stage": "origin",
+    "text": "Classes and reductions for unitary tasks are defined.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "ucpspace2026",
+    "ref": null,
+    "stage": "development",
+    "text": "Unitary synthesis and quantum commitments are linked to open classical questions.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "uqip2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Interactive proofs and polynomial space are shown to agree.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Agreement on the definitions is a condition for further progress, and recent papers still propose changes."
+ },
+ "explicit-hard-unitary": {
+  "overview": "This is the quantum form of an old problem. Most Boolean functions are hard, but nobody can point to one that is provably so. For unitaries there is more structure to use, including a geometry in which complexity is a distance. That was the hope behind the geometric approach.",
+  "steps": [
+   {
+    "year": 1995,
+    "paper": "knill1995",
+    "ref": null,
+    "stage": "origin",
+    "text": "Almost all unitaries are shown to be hard.",
+    "status": "open"
+   },
+   {
+    "year": 2005,
+    "paper": "nielsen2006a",
+    "ref": null,
+    "stage": "development",
+    "text": "Shortest paths are proposed as a source of lower bounds.",
+    "status": "open"
+   },
+   {
+    "year": 2019,
+    "paper": "brandao2021",
+    "ref": null,
+    "stage": "current",
+    "text": "Designs give lower bounds for typical members of random families.",
+    "status": "open"
+   }
+  ],
+  "outlook": "A superlinear lower bound for one explicit unitary, in general circuits, would already be progress."
+ },
+ "weyl-chamber": {
+  "overview": "Fifteen numbers fix a two-qubit gate, but twelve of them describe local gates. The other three can be drawn. The identity, the controlled-NOT and the swap become points in a solid, and distances and volumes in it say how gates compare. It is the clearest example of geometry at work on unitaries.",
+  "steps": [
+   {
+    "year": 2000,
+    "paper": "makhlin2002",
+    "ref": null,
+    "stage": "origin",
+    "text": "Local invariants separate the classes of two-qubit gates.",
+    "status": "partial"
+   },
+   {
+    "year": 2003,
+    "paper": "zhang2003",
+    "ref": null,
+    "stage": "development",
+    "text": "The classes are drawn as a tetrahedron, and half of it is found to be perfect entanglers.",
+    "status": "partial"
+   },
+   {
+    "year": 2013,
+    "paper": "watts2013",
+    "ref": null,
+    "stage": "development",
+    "text": "With the invariant volume, the share of perfect entanglers is more than 84%.",
+    "status": "partial"
+   },
+   {
+    "year": 2018,
+    "paper": "billiard2017",
+    "ref": null,
+    "stage": "development",
+    "text": "Repeating a gate moves its point like a ball in a billiard.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "kakclass2026",
+    "ref": null,
+    "stage": "current",
+    "text": "The exact meaning of the chamber is re-examined.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A correct and complete description, with phases and both notions of equivalence, would settle the picture for qubits."
+ },
+ "nielsen-geometry": {
+  "overview": "A circuit is a path from the identity to the target, made of small steps in a few allowed directions. Replace the steps by a smooth motion, and the rule that some directions are forbidden by a high price for them. Then the best circuit becomes a geodesic. Knowing the start of a circuit normally says nothing about the rest. Knowing the start of a geodesic determines it.",
+  "steps": [
+   {
+    "year": 1976,
+    "paper": "milnor1976",
+    "ref": null,
+    "stage": "precursor",
+    "text": "The curvature of Lie groups with one-sided invariant metrics is worked out.",
+    "status": null
+   },
+   {
+    "year": 2005,
+    "paper": "nielsen2006a",
+    "ref": null,
+    "stage": "origin",
+    "text": "Path length is shown to bound circuit size from below.",
+    "status": "established"
+   },
+   {
+    "year": 2006,
+    "paper": "nielsen2006b",
+    "ref": null,
+    "stage": "development",
+    "text": "The converse is proved, with polynomial overhead.",
+    "status": "established"
+   },
+   {
+    "year": 2006,
+    "paper": "dowling2008",
+    "ref": null,
+    "stage": "development",
+    "text": "The connection, the curvature and the geodesic equation are computed.",
+    "status": "established"
+   },
+   {
+    "year": 2008,
+    "paper": "gu2008",
+    "ref": null,
+    "stage": "current",
+    "text": "The optimal cost is computed exactly for problems with a Cartan structure.",
+    "status": "established"
+   }
+  ],
+  "outlook": "A lower bound for a particular unitary, proved by geometry and not known otherwise, would fulfil the original aim."
+ },
+ "metric-equivalence": {
+  "overview": "Nielsen's metric contains choices: which directions are expensive, and how expensive. If the answer depended on them, geometry would say little about computation. The theorem shows that it does not, as long as the answers are compared only up to polynomial factors.",
+  "steps": [
+   {
+    "year": 2006,
+    "paper": "nielsen2006b",
+    "ref": null,
+    "stage": "origin",
+    "text": "One metric is shown to be equivalent to circuits.",
+    "status": "partial"
+   },
+   {
+    "year": 2021,
+    "paper": "auzzi2021",
+    "ref": null,
+    "stage": "development",
+    "text": "Penalties that grow gradually with the number of qubits are studied.",
+    "status": "partial"
+   },
+   {
+    "year": 2022,
+    "paper": "brown2022",
+    "ref": null,
+    "stage": "current",
+    "text": "Equivalence is proved for a whole class of metrics.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A necessary and sufficient condition on the penalties would complete the theorem."
+ },
+ "curvature-complexity": {
+  "overview": "In a curved space the volume of a ball grows faster or more slowly than in a flat one, and curvature sets the limit. If balls of moderate radius cannot fill the group, most unitaries lie far away. This replaces the counting of circuits by an inequality from differential geometry.",
+  "steps": [
+   {
+    "year": 1976,
+    "paper": "milnor1976",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Curvature of invariant metrics is expressed through the Lie algebra.",
+    "status": null
+   },
+   {
+    "year": 2006,
+    "paper": "dowling2008",
+    "ref": null,
+    "stage": "origin",
+    "text": "The curvature of the complexity metric is computed.",
+    "status": "partial"
+   },
+   {
+    "year": 2021,
+    "paper": "brown2023lb",
+    "ref": null,
+    "stage": "current",
+    "text": "The volume inequality gives exponential lower bounds for typical unitaries.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Using curvature along one geodesic, not on average, might reach individual unitaries."
+ },
+ "cut-points": {
+  "overview": "Walk along a great circle on a sphere. Beyond the opposite pole the path is still straight, but it is no longer the shortest. The unitary group is compact, so every evolution meets this fate. When it does depends on whether the dynamics is chaotic.",
+  "steps": [
+   {
+    "year": 2020,
+    "paper": "balasubramanian2020",
+    "ref": null,
+    "stage": "origin",
+    "text": "Conjugate points are studied in the SYK model, for chaotic and integrable cases.",
+    "status": "partial"
+   },
+   {
+    "year": 2021,
+    "paper": "auzzi2021",
+    "ref": null,
+    "stage": "development",
+    "text": "Conjugate points are found for many qubits with gradual penalties.",
+    "status": "partial"
+   },
+   {
+    "year": 2022,
+    "paper": "hydro2021",
+    "ref": null,
+    "stage": "development",
+    "text": "For large N the problem is mapped to an ideal fluid.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "costfactors2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Several penalties give several families of conjugate points.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A bound on global shortcuts for one interacting model would go beyond what is now possible."
+ },
+ "complexity-growth": {
+  "overview": "Stir a system at random and it becomes harder to describe. How fast? If every gate added its full share of complexity, growth would be linear. A later gate could undo an earlier one, so this has to be proved. The first proof used the dimension of the set of unitaries reachable by a circuit pattern.",
+  "steps": [
+   {
+    "year": 2018,
+    "paper": "brown2018",
+    "ref": null,
+    "stage": "origin",
+    "text": "Linear growth and a second law of complexity are proposed.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2019,
+    "paper": "brandao2021",
+    "ref": null,
+    "stage": "development",
+    "text": "Designs imply growth for random circuits.",
+    "status": "partial"
+   },
+   {
+    "year": 2022,
+    "paper": "haferkamp2022",
+    "ref": null,
+    "stage": "development",
+    "text": "Linear growth of the exact complexity is proved.",
+    "status": "partial"
+   },
+   {
+    "year": 2022,
+    "paper": "jian2022",
+    "ref": null,
+    "stage": "development",
+    "text": "Brownian models show the same growth.",
+    "status": "partial"
+   },
+   {
+    "year": 2022,
+    "paper": "li2022",
+    "ref": null,
+    "stage": "current",
+    "text": "Two short proofs are found.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A theorem for one time-independent Hamiltonian would be the decisive step."
+ },
+ "time-optimal": {
+  "overview": "A laboratory does not count gates. It counts time. Fast local pulses are nearly free, and the slow interaction between spins sets the clock. The minimal time is a distance that ignores local directions, which leads to a geometry where some directions of motion are forbidden.",
+  "steps": [
+   {
+    "year": 2001,
+    "paper": "khaneja2001b",
+    "ref": null,
+    "stage": "origin",
+    "text": "Minimal times are computed in spin systems with fast local control.",
+    "status": "partial"
+   },
+   {
+    "year": 2006,
+    "paper": "carlini2006",
+    "ref": null,
+    "stage": "development",
+    "text": "A variational principle covers general constraints.",
+    "status": "partial"
+   },
+   {
+    "year": 2008,
+    "paper": "gu2008",
+    "ref": null,
+    "stage": "current",
+    "text": "A related class with a Cartan structure is solved exactly.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "An exact minimal time for a natural three-qubit gate, such as Toffoli, would be a landmark."
+ },
+ "riemannian-optimisation": {
+  "overview": "A list of angles is a map of the group, and like any map it distorts. Some points are covered many times and some directions vanish. Moving on the group itself avoids the distortion. On the full group simple cost functions have no false minima, so difficulties come from the restriction to a circuit.",
+  "steps": [
+   {
+    "year": 2023,
+    "paper": "riemann2022",
+    "ref": null,
+    "stage": "origin",
+    "text": "Gradient flow on the special unitary group is applied to circuits.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A bound on the number of gradient components needed for a given accuracy would make the method predictable."
+ },
+ "lie-rank": {
+  "overview": "Apply one Hamiltonian, then another, then undo both in the same order. The result is a small motion in a new direction, the commutator. Repeating this fills the space of all directions that commutators can reach. This one idea explains universality, its failures and much of the geometry on this map.",
+  "steps": [
+   {
+    "year": 1972,
+    "paper": "jurdjevic1972",
+    "ref": null,
+    "stage": "origin",
+    "text": "Reachable sets of control systems on Lie groups are described.",
+    "status": "established"
+   },
+   {
+    "year": 1995,
+    "paper": "barenco1995",
+    "ref": null,
+    "stage": "development",
+    "text": "Universality of gates is shown by explicit circuits, the discrete side of the same question.",
+    "status": "established"
+   },
+   {
+    "year": 2011,
+    "paper": "zeier2011",
+    "ref": null,
+    "stage": "current",
+    "text": "Symmetry gives tests that avoid computing the whole algebra.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Efficient tests for large systems given by local terms are the useful next step."
+ },
+ "dla-classification": {
+  "overview": "The Lie algebra generated by the terms of a Hamiltonian says which unitaries its dynamics can reach. Its dimension separates systems that a classical computer can follow from those that explore the whole space. A list of possible algebras is a list of possible kinds of dynamics.",
+  "steps": [
+   {
+    "year": 2011,
+    "paper": "zeier2011",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Irreducible subalgebras are organised in a lattice.",
+    "status": null
+   },
+   {
+    "year": 2024,
+    "paper": "wiersema2024",
+    "ref": null,
+    "stage": "origin",
+    "text": "Spin chains are classified.",
+    "status": "partial"
+   },
+   {
+    "year": 2024,
+    "paper": "aguilar2024",
+    "ref": null,
+    "stage": "development",
+    "text": "All algebras generated by Pauli operators are classified.",
+    "status": "partial"
+   },
+   {
+    "year": 2024,
+    "paper": "allcock2024",
+    "ref": null,
+    "stage": "development",
+    "text": "Algebras of the QAOA algorithm are studied for families of graphs.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "fixedgate2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Fixed entangling gates are included.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A classification in two dimensions, or for sums of Pauli operators, would extend the known cases."
+ },
+ "barren-plateaus": {
+  "overview": "A circuit that can do everything is hard to train. A random point in a huge group looks the same in all directions, and the slope vanishes. A circuit confined to a small group keeps its slope, but then a classical computer can often follow it too. The size of one Lie algebra controls both effects.",
+  "steps": [
+   {
+    "year": 2022,
+    "paper": "larocca2022",
+    "ref": null,
+    "stage": "origin",
+    "text": "Gradients are related to controllability.",
+    "status": "conjectured"
+   },
+   {
+    "year": 2024,
+    "paper": "fontana2024",
+    "ref": null,
+    "stage": "development",
+    "text": "The scaling with the dimension of the algebra is proved for a class of circuits.",
+    "status": "established"
+   },
+   {
+    "year": 2024,
+    "paper": "ragone2024",
+    "ref": null,
+    "stage": "current",
+    "text": "An exact formula covers several causes of the effect.",
+    "status": "established"
+   }
+  ],
+  "outlook": "A theorem on whether every trainable circuit of this kind is easy to simulate would settle the practical question."
+ },
+ "bosonic-algebras": {
+  "overview": "Light and vibrations have infinitely many levels. The unitary group is then infinite-dimensional, and theorems for compact groups no longer apply. Commutators of polynomials in position and momentum can grow in degree without end. Finding when they stop tells which systems have exact, finite descriptions.",
+  "steps": [
+   {
+    "year": 2011,
+    "paper": "zeier2011",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Symmetry methods are applied to bosonic systems.",
+    "status": null
+   },
+   {
+    "year": 2026,
+    "paper": "quadratic2026",
+    "ref": null,
+    "stage": "origin",
+    "text": "Universality with quadratic angular-momentum operations is made precise.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "bosonic2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Criteria for finite dimension are given.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "An independent check of the criteria on known models would be the first step."
+ },
+ "unitary-designs": {
+  "overview": "A uniformly random unitary cannot be produced efficiently, since most unitaries are hard. Many uses of randomness only look at low moments. A design is a small set of unitaries that agrees with the uniform one on these moments, as a few points on a sphere can have the same average as the whole surface.",
+  "steps": [
+   {
+    "year": 2009,
+    "paper": "harrow2009",
+    "ref": null,
+    "stage": "origin",
+    "text": "Random circuits approximate two moments.",
+    "status": "partial"
+   },
+   {
+    "year": 2012,
+    "paper": "brandao2016",
+    "ref": null,
+    "stage": "development",
+    "text": "All moments are reached with polynomially many gates.",
+    "status": "partial"
+   },
+   {
+    "year": 2016,
+    "paper": "webb2016",
+    "ref": null,
+    "stage": "development",
+    "text": "The Clifford group is shown to match three moments.",
+    "status": "partial"
+   },
+   {
+    "year": 2024,
+    "paper": "schuster2024",
+    "ref": null,
+    "stage": "development",
+    "text": "Gluing small blocks gives logarithmic depth.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "designs2026b",
+    "ref": null,
+    "stage": "development",
+    "text": "Designs with a number of T gates proportional to n are claimed.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "unstructured2026",
+    "ref": null,
+    "stage": "development",
+    "text": "Optimal bounds are claimed for unstructured random circuits.",
+    "status": "claimed"
+   },
+   {
+    "year": 2026,
+    "paper": "designs2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Optimal gate count and depth are claimed for high orders.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "Agreement among the December results, which use different methods, would confirm the optimal scaling."
+ },
+ "pseudorandom-unitaries": {
+  "overview": "A pseudorandom number looks random to anyone with limited time. The same idea for unitaries was proposed long before it could be proved. The difficulty was that a test can apply the unitary many times, to entangled inputs, and also backwards.",
+  "steps": [
+   {
+    "year": 2024,
+    "paper": "ma2024",
+    "ref": null,
+    "stage": "origin",
+    "text": "Existence is proved from one-way functions.",
+    "status": "partial"
+   },
+   {
+    "year": 2024,
+    "paper": "schuster2024",
+    "ref": null,
+    "stage": "development",
+    "text": "Depth is reduced far below what was thought possible.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "scalable2026",
+    "ref": null,
+    "stage": "development",
+    "text": "Scalable security is linked to the unitary synthesis problem.",
+    "status": "partial"
+   },
+   {
+    "year": 2026,
+    "paper": "randomoracle2026",
+    "ref": null,
+    "stage": "current",
+    "text": "Scalable security is excluded in a random-oracle model.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A scalable construction outside the random-oracle model, or a general proof against it, is the next question."
+ },
+ "learning-unitaries": {
+  "overview": "Synthesis starts from a matrix and asks for a circuit. Learning starts from a device and asks for the matrix. The number d² is the number of parameters of the unitary, and 1/ε is the best scaling that quantum mechanics allows, reached by letting errors build up coherently.",
+  "steps": [
+   {
+    "year": 2023,
+    "paper": "haah2023",
+    "ref": null,
+    "stage": "origin",
+    "text": "The optimal number of uses is found.",
+    "status": "established"
+   },
+   {
+    "year": 2024,
+    "paper": "zhao2023",
+    "ref": null,
+    "stage": "current",
+    "text": "The number of uses is related to the number of gates.",
+    "status": "established"
+   }
+  ],
+  "outlook": "A class of circuits that is learnable in polynomial time and larger than the known ones would be useful."
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "goal": "To understand how unitary operations decompose into simple ones, which sets of operations are universal, and how the geometry of the unitary group determines what an operation costs.",
+ "updated": "31 December 2026",
+ "stages": [
+  {
+   "title": "Check",
+   "text": "Confirm recent claims that later questions rely on, and build a common reference.",
+   "questions": [
+    {
+     "id": "compare",
+     "title": "Which decompositions are the same?",
+     "kind": "Synthesis",
+     "why": "Many methods carry different names but use one recursion. A clear list shows where there is room for a new one.",
+     "have": "A 2025 preprint that identifies three leading methods as one recursive Cartan decomposition.",
+     "first": "Implement the cosine-sine, Shannon and block ZXZ methods for three qubits and compare the subgroups they use at each level.",
+     "done": "Every method in the list is described by its sequence of subgroups and its count of controlled-NOT gates.",
+     "nodes": [
+      "recursive-cartan",
+      "cosine-sine",
+      "two-qubit-canonical",
+      "two-level"
+     ],
+     "notes": [],
+     "start": true
+    },
+    {
+     "id": "fourteen",
+     "title": "Are 14 gates enough for three qubits?",
+     "kind": "Computation",
+     "why": "It is the smallest case where the count of parameters has not been matched by a method.",
+     "have": "A topological argument for 14 gates and an algorithm with 16, both in recent preprints.",
+     "first": "Recompute the degree modulo two for one circuit pattern with independent code.",
+     "done": "The degree is confirmed, or an error is found.",
+     "nodes": [
+      "three-qubit-cnots",
+      "cnot-count"
+     ],
+     "notes": [],
+     "start": true
+    },
+    {
+     "id": "oracle",
+     "title": "Does the unitary synthesis construction work?",
+     "kind": "Computation",
+     "why": "A positive answer changes how the difficulty of quantum operations is understood.",
+     "have": "Two manuscripts from 2026 that have not been independently confirmed.",
+     "first": "Build the oracle and the circuit of the December scheme for two qubits and simulate them.",
+     "done": "The simulated error agrees with the stated bound for two and three qubits.",
+     "nodes": [
+      "unitary-synthesis-problem",
+      "unitary-complexity"
+     ],
+     "notes": [],
+     "start": true
+    }
+   ]
+  },
+  {
+   "title": "Universality",
+   "text": "From single gate sets to families of them.",
+   "questions": [
+    {
+     "id": "lattice",
+     "title": "What are the known non-universal classes?",
+     "kind": "Synthesis",
+     "why": "A classification of quantum gate sets has to contain them all.",
+     "have": "The classical reversible classification, the Pauli Lie algebras, Clifford gates and matchgates.",
+     "first": "Draw the inclusions among Clifford, matchgate, diagonal, real and symmetric gates.",
+     "done": "Each inclusion in the diagram has a proof or a source.",
+     "nodes": [
+      "gate-set-classification",
+      "matchgates",
+      "dla-classification"
+     ],
+     "notes": []
+    },
+    {
+     "id": "symmetry",
+     "title": "What do local symmetric gates miss?",
+     "kind": "Computation",
+     "why": "Real devices conserve quantities, and the missing operations limit them.",
+     "have": "A no-go theorem and explicit results for U(1) and SU(2).",
+     "first": "Compute the codimension of the local algebra for small systems and several symmetry groups.",
+     "done": "A table for all systems up to eight qubits, with a formula that explains it.",
+     "nodes": [
+      "symmetric-universality",
+      "lie-rank"
+     ],
+     "notes": [],
+     "needs": [
+      "lattice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Geometry",
+   "text": "Use the shape of the group to measure cost.",
+   "questions": [
+    {
+     "id": "su4",
+     "title": "What are all shortest paths in SU(4)?",
+     "kind": "Theory",
+     "why": "Two qubits are the only case where circuits and geodesics can be compared in full.",
+     "have": "The geodesic equation, the canonical form and exact controlled-NOT counts.",
+     "first": "Integrate the geodesic equation for one penalty on nonlocal directions and plot the distance over the tetrahedron.",
+     "done": "The distance is known as a function of the three canonical parameters and the penalty.",
+     "nodes": [
+      "nielsen-geometry",
+      "weyl-chamber",
+      "two-qubit-canonical",
+      "time-optimal"
+     ],
+     "notes": [],
+     "needs": [
+      "compare"
+     ]
+    },
+    {
+     "id": "cut",
+     "title": "When does exp(−iHt) stop being the shortest path?",
+     "kind": "Computation",
+     "why": "It decides how long complexity can grow.",
+     "have": "Conjugate points in model systems, which are local information only.",
+     "first": "Find global shortest paths numerically for random two-qubit Hamiltonians.",
+     "done": "The cut time is known for two qubits and compared with the first conjugate point.",
+     "nodes": [
+      "cut-points",
+      "complexity-growth"
+     ],
+     "notes": [],
+     "needs": [
+      "su4"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cost",
+   "text": "Bring geometry and algebra to bear on circuits.",
+   "questions": [
+    {
+     "id": "t-exponent",
+     "title": "What is the T-count of a general unitary?",
+     "kind": "Theory",
+     "why": "T gates dominate the cost of a fault-tolerant computer.",
+     "have": "Upper exponent 5n/4 and lower exponent n.",
+     "first": "Write the three known methods in one notation and find what each step loses.",
+     "done": "The exponent is n, or a lower bound above n is proved.",
+     "nodes": [
+      "t-count-unitaries",
+      "clifford-t-exact",
+      "cosine-sine"
+     ],
+     "notes": [],
+     "needs": [
+      "compare"
+     ]
+    },
+    {
+     "id": "individual",
+     "title": "Can geometry bound a single unitary?",
+     "kind": "Theory",
+     "why": "Counting and curvature only speak of typical unitaries.",
+     "have": "Volume bounds from curvature and a list of exact geodesics.",
+     "first": "Look for a lower bound on the distance to the Fourier transform on two and three qubits.",
+     "done": "A bound for one explicit family that does not follow from counting.",
+     "nodes": [
+      "explicit-hard-unitary",
+      "curvature-complexity",
+      "nielsen-geometry"
+     ],
+     "notes": [],
+     "needs": [
+      "su4"
+     ]
+    }
+   ]
+  }
+ ]
+}

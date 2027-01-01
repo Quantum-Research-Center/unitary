@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circuits as shortest paths · Unitary operations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=nielsen-geometry">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Geometry of the unitary group</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Geometry of the unitary group</div>
+<h1>Circuits as shortest paths</h1>
+<p class="claim">With a metric that makes many-body directions expensive, the length of the shortest path to a unitary bounds the size of its circuits.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">A circuit is a path from the identity to the target, made of small steps in a few allowed directions. Replace the steps by a smooth motion, and the rule that some directions are forbidden by a high price for them. Then the best circuit becomes a geodesic. Knowing the start of a circuit normally says nothing about the rest. Knowing the start of a geodesic determines it.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Nielsen showed that a suitable metric on SU(2ⁿ) gives a lower bound on exact circuit size. Nielsen, Dowling, Gu and Doherty showed that short paths can in turn be converted to circuits with polynomial overhead. The shortest paths obey a geodesic equation, so the initial velocity fixes the whole path.</p>
+<blockquote>Finding optimal quantum circuits is essentially equivalent to finding the shortest path between two points in a certain curved geometry. (Abstract)</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">1976</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>The curvature of Lie groups with one-sided invariant metrics is worked out.</p>
+<div class="src">Milnor (1976). <a href="https://doi.org/10.1016/S0001-8708(76)80002-3" target="_blank" rel="noopener"><i>Curvatures of left invariant metrics on lie groups</i></a>. Advances in Mathematics 21, 293 (1976)</div>
+</div></li>
+<li>
+<div class="yr">2005</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>Path length is shown to bound circuit size from below.</p>
+<div class="src">Nielsen (2005). <a href="https://arxiv.org/abs/quant-ph/0502070" target="_blank" rel="noopener"><i>A geometric approach to quantum circuit lower bounds</i></a>. arXiv:quant-ph/0502070 (2005)</div>
+</div></li>
+<li>
+<div class="yr">2006</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>The converse is proved, with polynomial overhead.</p>
+<div class="src">Nielsen, Dowling, Gu &amp; Doherty (2006). <a href="https://arxiv.org/abs/quant-ph/0603161" target="_blank" rel="noopener"><i>Quantum Computation as Geometry</i></a>. Science 311, 1133 (2006)</div>
+</div></li>
+<li>
+<div class="yr">2006</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Established</div>
+<p>The connection, the curvature and the geodesic equation are computed.</p>
+<div class="src">Dowling &amp; Nielsen (2006). <a href="https://arxiv.org/abs/quant-ph/0701004" target="_blank" rel="noopener"><i>The geometry of quantum computation</i></a>. arXiv:quant-ph/0701004 (2006)</div>
+</div></li>
+<li>
+<div class="yr">2008</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Established</div>
+<p>The optimal cost is computed exactly for problems with a Cartan structure.</p>
+<div class="src">Gu, Doherty &amp; Nielsen (2008). <a href="https://arxiv.org/abs/0808.3212" target="_blank" rel="noopener"><i>Quantum Control via Geometry: An explicit example</i></a>. Phys. Rev. A 78, 032327 (2008)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>The equivalence holds up to polynomial factors. Computing shortest paths for a unitary of interest is itself hard, and few exact solutions are known.</p>
+<p class="note"><span class="lbl">What would move it</span> A lower bound for a particular unitary, proved by geometry and not known otherwise, would fulfil the original aim.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Exact solutions are few. Each new one is a test of the whole approach.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Solve the two-qubit case completely</h3><span class=kind>Computation</span></div>
+<p>With one penalty for the nonlocal directions, compute all shortest paths in SU(4) and compare lengths with controlled-NOT counts.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/quant-ph/0701004" target="_blank" rel="noopener">Geometry of quantum computation</a> (2006); <a href="https://arxiv.org/abs/quant-ph/0308033" target="_blank" rel="noopener">Minimal two-qubit circuits</a> (2004)</div>
+</li>
+<li>
+<div class="dhead"><h3>Collect the exact solutions</h3><span class=kind>Synthesis</span></div>
+<p>List every unitary for which the shortest path is known, with the metric and the method used.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/quant-ph/0502070" target="_blank" rel="noopener">Geometric lower bounds</a> (2005); <a href="https://arxiv.org/abs/0808.3212" target="_blank" rel="noopener">Geometric control: an example</a> (2008)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../geometry/metric-equivalence.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Equivalence of metrics</span><small>Geometry of the unitary group</small></a></li>
+<li><a href="../geometry/curvature-complexity.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Curvature and typical complexity</span><small>Geometry of the unitary group</small></a></li>
+<li><a href="../geometry/cut-points.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Where geodesics stop being shortest</span><small>Geometry of the unitary group</small></a></li>
+<li><a href="../geometry/time-optimal.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Time-optimal gates</span><small>Geometry of the unitary group</small></a></li>
+<li><a href="../circuit-cost/explicit-hard-unitary.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg><span>An explicit hard unitary</span><small>Size and depth of circuits</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Nielsen (2005). <a href="https://arxiv.org/abs/quant-ph/0502070" target="_blank" rel="noopener"><i>A geometric approach to quantum circuit lower bounds</i></a>. arXiv:quant-ph/0502070 (2005)</li>
+<li>Nielsen, Dowling, Gu &amp; Doherty (2006). <a href="https://arxiv.org/abs/quant-ph/0603161" target="_blank" rel="noopener"><i>Quantum Computation as Geometry</i></a>. Science 311, 1133 (2006)</li>
+<li>Dowling &amp; Nielsen (2006). <a href="https://arxiv.org/abs/quant-ph/0701004" target="_blank" rel="noopener"><i>The geometry of quantum computation</i></a>. arXiv:quant-ph/0701004 (2006)</li>
+<li>Gu, Doherty &amp; Nielsen (2008). <a href="https://arxiv.org/abs/0808.3212" target="_blank" rel="noopener"><i>Quantum Control via Geometry: An explicit example</i></a>. Phys. Rev. A 78, 032327 (2008)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>

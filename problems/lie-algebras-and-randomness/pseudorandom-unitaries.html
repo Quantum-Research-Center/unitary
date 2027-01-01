@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pseudorandom unitaries · Unitary operations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=pseudorandom-unitaries">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Lie algebras and randomness</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Lie algebras and randomness</div>
+<h1>Pseudorandom unitaries</h1>
+<p class="claim">If quantum-secure one-way functions exist, there are efficient circuits that no efficient test can tell from random unitaries.</p>
+<div class="meta-row"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span><span class="hint">Settled in some cases only.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">A pseudorandom number looks random to anyone with limited time. The same idea for unitaries was proposed long before it could be proved. The difficulty was that a test can apply the unitary many times, to entangled inputs, and also backwards.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Ma and Huang proved existence, also when the test may apply the inverse. Schuster and colleagues gave versions of very low depth. These results rest on a cryptographic assumption.</p>
+<blockquote>Pseudorandom unitaries exist, assuming that any quantum-secure one-way function exists. (Abstract)</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2024</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Partial</div>
+<p>Existence is proved from one-way functions.</p>
+<div class="src">Ma &amp; Huang (2024). <a href="https://arxiv.org/abs/2410.10116" target="_blank" rel="noopener"><i>How to Construct Random Unitaries</i></a>. arXiv:2410.10116 (2024)</div>
+</div></li>
+<li>
+<div class="yr">2024</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>Depth is reduced far below what was thought possible.</p>
+<div class="src">Schuster, Haferkamp &amp; Huang (2024). <a href="https://arxiv.org/abs/2407.07754" target="_blank" rel="noopener"><i>Random unitaries in extremely low depth</i></a>. arXiv:2407.07754 (2024)</div>
+</div></li>
+<li>
+<div class="yr">2026</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>Scalable security is linked to the unitary synthesis problem.</p>
+<div class="src">Brakerski &amp; Yuen (2026). <a href="https://arxiv.org/abs/2605.09957" target="_blank" rel="noopener"><i>On Scalable Pseudorandom Unitaries and the Unitary Synthesis Problem</i></a>. arXiv:2605.09957 (2026)</div>
+</div></li>
+<li>
+<div class="yr">2026</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Partial</div>
+<p>Scalable security is excluded in a random-oracle model.</p>
+<div class="src">Huang, Ramkumar &amp; Wright (2026). <a href="https://arxiv.org/abs/2610.06700" target="_blank" rel="noopener"><i>Random-Oracle Unitary Synthesis is Impossible</i></a>. arXiv:2610.06700 (2026)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Whether security can be made independent of the number of qubits is open. In one standard model a 2026 preprint shows that it cannot.</p>
+<p class="note"><span class="lbl">What would move it</span> A scalable construction outside the random-oracle model, or a general proof against it, is the next question.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The link with unitary synthesis makes progress on either side useful for the other.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Work out the consequences of the new synthesis claims</h3><span class=kind>Synthesis</span></div>
+<p>If the positive answer to the synthesis problem holds, list which statements about pseudorandom unitaries follow and which do not.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/2605.09957" target="_blank" rel="noopener">Scalable pseudorandom unitaries</a> (2026); <a href="https://arxiv.org/abs/2612.20543" target="_blank" rel="noopener">Synthesis with linear queries</a> (2026); <a href="https://arxiv.org/abs/2610.06700" target="_blank" rel="noopener">Random oracles are not enough</a> (2026)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../lie-algebras-and-randomness/unitary-designs.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Unitary designs</span><small>Lie algebras and randomness</small></a></li>
+<li><a href="../circuit-cost/unitary-synthesis-problem.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><rect x="-3.2" y="-3.2" width="6.4" height="6.4" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg><span>Unitary synthesis problem</span><small>Size and depth of circuits</small></a></li>
+<li><a href="../circuit-cost/unitary-complexity.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Complexity of unitary tasks</span><small>Size and depth of circuits</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Ma &amp; Huang (2024). <a href="https://arxiv.org/abs/2410.10116" target="_blank" rel="noopener"><i>How to Construct Random Unitaries</i></a>. arXiv:2410.10116 (2024)</li>
+<li>Schuster, Haferkamp &amp; Huang (2024). <a href="https://arxiv.org/abs/2407.07754" target="_blank" rel="noopener"><i>Random unitaries in extremely low depth</i></a>. arXiv:2407.07754 (2024)</li>
+<li>Brakerski &amp; Yuen (2026). <a href="https://arxiv.org/abs/2605.09957" target="_blank" rel="noopener"><i>On Scalable Pseudorandom Unitaries and the Unitary Synthesis Problem</i></a>. arXiv:2605.09957 (2026)</li>
+<li>Huang, Ramkumar &amp; Wright (2026). <a href="https://arxiv.org/abs/2610.06700" target="_blank" rel="noopener"><i>Random-Oracle Unitary Synthesis is Impossible</i></a>. arXiv:2610.06700 (2026)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>

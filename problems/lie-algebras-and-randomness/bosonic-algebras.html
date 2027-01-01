@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bosons and infinite dimension · Unitary operations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=bosonic-algebras">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Lie algebras and randomness</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Lie algebras and randomness</div>
+<h1>Bosons and infinite dimension</h1>
+<p class="claim">For bosonic systems the Lie algebra of the controls is usually infinite-dimensional, and there are criteria for the exceptions.</p>
+<div class="meta-row"><span class="st st-claimed"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Claimed</span><span class="hint">A proposal or recent result, not yet independently confirmed.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Light and vibrations have infinitely many levels. The unitary group is then infinite-dimensional, and theorems for compact groups no longer apply. Commutators of polynomials in position and momentum can grow in degree without end. Finding when they stop tells which systems have exact, finite descriptions.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Quadratic Hamiltonians generate a finite-dimensional algebra. A December 2026 preprint gives necessary and sufficient criteria for a class of interacting systems. Another 2026 preprint shows that quadratic angular-momentum operations are universal in each sector of fixed particle number, while the abstract algebra has an obstruction.</p>
+<blockquote>The authors give criteria to decide whether the algebras are finite-dimensional from the Hamiltonian alone. (Abstract)</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2011</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Symmetry methods are applied to bosonic systems.</p>
+<div class="src">Zeier &amp; Schulte-Herbrueggen (2011). <a href="https://arxiv.org/abs/1012.5256" target="_blank" rel="noopener"><i>Symmetry Principles in Quantum Systems Theory</i></a>. J. Math. Phys. 52, 113510 (2011)</div>
+</div></li>
+<li>
+<div class="yr">2026</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Claimed</div>
+<p>Universality with quadratic angular-momentum operations is made precise.</p>
+<div class="src">Heib &amp; Milman (2026). <a href="https://arxiv.org/abs/2609.15302" target="_blank" rel="noopener"><i>Universality from Quadratic Angular-Momentum Operations: Exact Dynamical Lie Algebras and the Role of the Casimir Obstruction</i></a>. arXiv:2609.15302 (2026)</div>
+</div></li>
+<li>
+<div class="yr">2026</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Claimed</div>
+<p>Criteria for finite dimension are given.</p>
+<div class="src">Heib, Zeier &amp; Bruschi (2026). <a href="https://arxiv.org/abs/2612.39956" target="_blank" rel="noopener"><i>Dimensional classification of bosonic dynamical Lie algebras</i></a>. arXiv:2612.39956 (2026)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>What universality should mean in infinite dimension, and how fast approximation can be, depends on energy limits that the algebra does not see.</p>
+<p class="note"><span class="lbl">What would move it</span> An independent check of the criteria on known models would be the first step.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">The criteria are algorithmic, so they can be tested directly.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Test the criteria on standard models</h3><span class=kind>Computation</span></div>
+<p>Apply the mode-matching algorithm to the Kerr oscillator, two coupled modes and an optomechanical system, and compare with known results.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/2612.39956" target="_blank" rel="noopener">Bosonic Lie algebras</a> (2026)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../lie-algebras-and-randomness/dla-classification.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Dynamical Lie algebras</span><small>Lie algebras and randomness</small></a></li>
+<li><a href="../lie-algebras-and-randomness/lie-rank.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Lie algebra of the controls</span><small>Lie algebras and randomness</small></a></li>
+<li><a href="../synthesis/solovay-kitaev.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Solovay-Kitaev theorem</span><small>Approximation and exact synthesis</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Heib &amp; Milman (2026). <a href="https://arxiv.org/abs/2609.15302" target="_blank" rel="noopener"><i>Universality from Quadratic Angular-Momentum Operations: Exact Dynamical Lie Algebras and the Role of the Casimir Obstruction</i></a>. arXiv:2609.15302 (2026)</li>
+<li>Heib, Zeier &amp; Bruschi (2026). <a href="https://arxiv.org/abs/2612.39956" target="_blank" rel="noopener"><i>Dimensional classification of bosonic dynamical Lie algebras</i></a>. arXiv:2612.39956 (2026)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>

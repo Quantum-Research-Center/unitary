@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning an unknown unitary · Unitary operations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=learning-unitaries">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Lie algebras and randomness</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Lie algebras and randomness</div>
+<h1>Learning an unknown unitary</h1>
+<p class="claim">An unknown unitary in dimension d can be learned to accuracy ε with a number of uses proportional to d²/ε, and no method does better.</p>
+<div class="meta-row"><span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span><span class="hint">Proved, derived or demonstrated, with a source.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Synthesis starts from a matrix and asks for a circuit. Learning starts from a device and asks for the matrix. The number d² is the number of parameters of the unitary, and 1/ε is the best scaling that quantum mechanics allows, reached by letting errors build up coherently.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Haah, Kothari, O&#x27;Donnell and Tang gave an algorithm that uses one qudit and proved the matching lower bound. When the unitary is known to come from G gates, the number of uses needed for a small average error grows linearly with G. The computation can still take time exponential in G.</p>
+<blockquote>The algorithm achieves error ε with O(d²/ε) applications of the unknown channel and only one qudit. (Abstract)</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2023</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Established</div>
+<p>The optimal number of uses is found.</p>
+<div class="src">Haah, Kothari, O&#x27;Donnell &amp; Tang (2023). <a href="https://arxiv.org/abs/2302.14066" target="_blank" rel="noopener"><i>Query-optimal estimation of unitary channels in diamond distance</i></a>. FOCS 2023, 363 (2023)</div>
+</div></li>
+<li>
+<div class="yr">2024</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Established</div>
+<p>The number of uses is related to the number of gates.</p>
+<div class="src">Zhao et al. (2024). <a href="https://arxiv.org/abs/2310.19882" target="_blank" rel="noopener"><i>Learning quantum states and unitaries of bounded gate complexity</i></a>. PRX Quantum 5, 040306 (2024)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Efficient learning, in time and not only in uses, is known only for restricted families.</p>
+<p class="note"><span class="lbl">What would move it</span> A class of circuits that is learnable in polynomial time and larger than the known ones would be useful.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Knowing the Lie algebra of a device should reduce the cost of learning it.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Learn within a known subgroup</h3><span class=kind>Theory</span></div>
+<p>If the unitary is known to lie in a group of dimension D, test whether the number of uses falls from d²/ε to D/ε.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/2302.14066" target="_blank" rel="noopener">Optimal estimation of unitaries</a> (2023); <a href="https://arxiv.org/abs/2309.05690" target="_blank" rel="noopener">Spin-chain Lie algebras</a> (2024)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../lie-algebras-and-randomness/unitary-designs.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Unitary designs</span><small>Lie algebras and randomness</small></a></li>
+<li><a href="../geometry/complexity-growth.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Linear growth of complexity</span><small>Geometry of the unitary group</small></a></li>
+<li><a href="../circuit-cost/unitary-complexity.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Complexity of unitary tasks</span><small>Size and depth of circuits</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Haah, Kothari, O&#x27;Donnell &amp; Tang (2023). <a href="https://arxiv.org/abs/2302.14066" target="_blank" rel="noopener"><i>Query-optimal estimation of unitary channels in diamond distance</i></a>. FOCS 2023, 363 (2023)</li>
+<li>Zhao et al. (2024). <a href="https://arxiv.org/abs/2310.19882" target="_blank" rel="noopener"><i>Learning quantum states and unitaries of bounded gate complexity</i></a>. PRX Quantum 5, 040306 (2024)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>

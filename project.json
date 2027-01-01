@@ -1,4 +1,13 @@
 {
-  "title": "Unitary",
-  "status": "In preparation"
+ "title": "Unitary operations",
+ "objective": "To understand how unitary operations are built from simple ones: how they decompose, which sets of gates are universal, and what the geometry of the unitary group says about the cost of a quantum computation.",
+ "description": "A map of unitary decompositions, universal gate sets, circuit synthesis and the geometry of quantum circuits, each result linked to its sources and marked as settled, partly settled or open.",
+ "question": "How is a unitary operation built from simple ones, and what does it cost?",
+ "places": [
+  "universal-gate-sets",
+  "gate-decomposition",
+  "circuit-synthesis",
+  "controllability-lie-rank",
+  "unitary-designs"
+ ]
 }

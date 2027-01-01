@@ -1,0 +1,853 @@
+{
+ "two-level": {
+  "summary": "The theorem is settled. The remaining work concerns structure and error.",
+  "directions": [
+   {
+    "title": "Find orders suited to structure",
+    "text": "For permutations, Fourier transforms and sparse unitaries, compare the number of non-trivial rotations over all elimination orders in small dimensions. Look for a rule that predicts the best one.",
+    "kind": "computation",
+    "builds_on": [
+     "reck1994",
+     "clements2016"
+    ]
+   },
+   {
+    "title": "Compare how errors spread",
+    "text": "Give each rotation the same small error and compute the distance to the target for both meshes as the dimension grows.",
+    "kind": "computation",
+    "builds_on": [
+     "clements2016"
+    ]
+   }
+  ]
+ },
+ "cosine-sine": {
+  "summary": "Progress has come from merging gates between neighbouring levels of the recursion.",
+  "directions": [
+   {
+    "title": "Bound what recursion can achieve",
+    "text": "Assume that a circuit is built by splitting off one qubit at a time. Count the parameters lost at each level and derive the best constant such a method can reach.",
+    "kind": "theory",
+    "builds_on": [
+     "shende2006",
+     "blockzxz2024"
+    ]
+   },
+   {
+    "title": "Start from better small circuits",
+    "text": "Insert the recent three-qubit constructions at the bottom of the recursion and recompute the leading constant.",
+    "kind": "computation",
+    "builds_on": [
+     "blockzxz2024",
+     "threeq2026"
+    ]
+   }
+  ]
+ },
+ "two-qubit-canonical": {
+  "summary": "The theorem is standard. Its bookkeeping deserves a careful treatment.",
+  "directions": [
+   {
+    "title": "Verify the symmetries by machine",
+    "text": "Compute the canonical parameters of random gates and of all their products with local gates. Check which identifications hold for SU(4) and which only up to a global phase.",
+    "kind": "computation",
+    "builds_on": [
+     "zhang2003",
+     "kakclass2026"
+    ]
+   },
+   {
+    "title": "Ask what survives for two qutrits",
+    "text": "The local group of two qutrits is too small for a Cartan decomposition. Count the nonlocal parameters and look for a useful normal form.",
+    "kind": "theory",
+    "builds_on": [
+     "kraus2001",
+     "recursive2025"
+    ]
+   }
+  ]
+ },
+ "recursive-cartan": {
+  "summary": "The classification of symmetric spaces limits the choices, so an exhaustive comparison is possible.",
+  "directions": [
+   {
+    "title": "Compare every path for three qubits",
+    "text": "List all sequences of Cartan decompositions of SU(8) that end in local gates. Compile each and count the controlled-NOT gates.",
+    "kind": "computation",
+    "builds_on": [
+     "recursive2025",
+     "blockzxz2024"
+    ]
+   },
+   {
+    "title": "Match the recursion to a symmetry",
+    "text": "For unitaries that are real, symplectic or commute with a Pauli operator, work out which recursion keeps the structure at every level.",
+    "kind": "theory",
+    "builds_on": [
+     "recursive2025",
+     "khaneja2001"
+    ]
+   }
+  ]
+ },
+ "sinkhorn-form": {
+  "summary": "This is a rare case where topology proves that a decomposition exists.",
+  "directions": [
+   {
+    "title": "Test the natural iteration",
+    "text": "Alternately fix the phases of rows and columns, starting from random phases. Record how often it converges for random unitaries of dimension 2 to 20, and to how many different forms.",
+    "kind": "computation",
+    "builds_on": [
+     "idel2015"
+    ]
+   },
+   {
+    "title": "Look for more theorems of the same kind",
+    "text": "List other pairs of submanifolds whose forced intersection would give a factorisation, and state each as a claim about circuits.",
+    "kind": "theory",
+    "builds_on": [
+     "idel2015"
+    ]
+   }
+  ]
+ },
+ "multi-controlled": {
+  "summary": "Upper bounds improve steadily. Lower bounds that allow measurement are the scarce part.",
+  "directions": [
+   {
+    "title": "Extend the isotropy bound",
+    "text": "The bound for CCZ layers excludes Hadamard gates. Find the first point in the proof that needs this assumption and test it on small circuits.",
+    "kind": "theory",
+    "builds_on": [
+     "ccz2026",
+     "beverland2020"
+    ]
+   },
+   {
+    "title": "Tabulate the known costs",
+    "text": "For one to ten controls, collect the best T-count, depth and number of ancillas, with and without measurement, and mark which entries are proved optimal.",
+    "kind": "synthesis",
+    "builds_on": [
+     "barenco1995",
+     "mctdepth2026",
+     "gosset2014"
+    ]
+   }
+  ]
+ },
+ "polynomial-blocks": {
+  "summary": "The link with decompositions of SU(2) suggests other groups as the next step.",
+  "directions": [
+   {
+    "title": "Replace SU(2) by a larger group",
+    "text": "Write the case of one variable as a factorisation in SU(2), then ask which functions arise from alternating products in SU(3).",
+    "kind": "theory",
+    "builds_on": [
+     "gilyen2018",
+     "qspst2025"
+    ]
+   }
+  ]
+ },
+ "product-formulas": {
+  "summary": "The two results use the same commutators and have rarely been compared.",
+  "directions": [
+   {
+    "title": "Follow a model from exact to approximate",
+    "text": "Start from a free-fermion chain, where a fixed-depth circuit exists, and add a small interaction. Measure how the best product changes with the strength.",
+    "kind": "computation",
+    "builds_on": [
+     "kokcu2021",
+     "childs2021"
+    ]
+   }
+  ]
+ },
+ "generic-universality": {
+  "summary": "The qualitative theorem is complete. Efficiency and exceptions lead to other nodes.",
+  "directions": [
+   {
+    "title": "Describe the exceptions",
+    "text": "List the known families of non-universal two-qubit gates and compute their dimension inside SU(4).",
+    "kind": "synthesis",
+    "builds_on": [
+     "deutsch1995",
+     "brylinski2002"
+    ]
+   }
+  ]
+ },
+ "entangling-criterion": {
+  "summary": "The natural extension is to restricted local gates.",
+  "directions": [
+   {
+    "title": "Restrict the local gates",
+    "text": "Replace all local gates by a finite group, such as the Clifford group, and ask which entangling gates remain universal.",
+    "kind": "theory",
+    "builds_on": [
+     "brylinski2002",
+     "sawicki2017"
+    ]
+   },
+   {
+    "title": "Count uses against entangling power",
+    "text": "For two qubits, compute how many uses of a gate are needed to reach every target, and compare with its entangling power.",
+    "kind": "computation",
+    "builds_on": [
+     "zanardi2000",
+     "zhang2003"
+    ]
+   }
+  ]
+ },
+ "deciding-universality": {
+  "summary": "The one-qudit algorithm can be implemented and used as a reference.",
+  "directions": [
+   {
+    "title": "Implement the one-qudit test",
+    "text": "Write the test with exact arithmetic for algebraic entries. Run it on the common gate sets and record the length of the word needed to come near the centre.",
+    "kind": "computation",
+    "builds_on": [
+     "sawicki2017"
+    ]
+   },
+   {
+    "title": "Improve the bound for qubits",
+    "text": "For two-qubit gates, search for sets that are not universal on two qubits but become so on three or more, and compare the largest case found with the general bound.",
+    "kind": "computation",
+    "builds_on": [
+     "ivanyos2006"
+    ]
+   }
+  ]
+ },
+ "gate-set-classification": {
+  "summary": "Work family by family, starting from those with a finite answer.",
+  "directions": [
+   {
+    "title": "Draw the known part of the lattice",
+    "text": "Collect the known non-universal classes, including Clifford gates, matchgates, diagonal and symmetric gates, and show which contains which.",
+    "kind": "synthesis",
+    "builds_on": [
+     "aaronson2015",
+     "jozsa2008",
+     "aguilar2024"
+    ]
+   },
+   {
+    "title": "Classify extensions of the Clifford group",
+    "text": "Ask which classes contain all Clifford gates. Test whether adding any one gate outside the group gives a universal set when ancillas are free.",
+    "kind": "theory",
+    "builds_on": [
+     "aaronson2015",
+     "bravyi2005"
+    ]
+   }
+  ]
+ },
+ "matchgates": {
+  "summary": "The example is the best test case for links between small groups and easy simulation.",
+  "directions": [
+   {
+    "title": "Measure the cost of leaving the group",
+    "text": "Add k swaps to a matchgate circuit and compute how the dimension of the space explored grows with k.",
+    "kind": "computation",
+    "builds_on": [
+     "jozsa2008",
+     "terhal2002"
+    ]
+   }
+  ]
+ },
+ "symmetric-universality": {
+  "summary": "The obstruction is linear algebra on the centre of the symmetric Lie algebra, so small cases can be computed.",
+  "directions": [
+   {
+    "title": "Compute the missing directions",
+    "text": "For a given symmetry, number of qubits and locality, compute the Lie algebra of the local symmetric gates and its codimension. Publish the table.",
+    "kind": "computation",
+    "builds_on": [
+     "marvian2022",
+     "superop2024"
+    ]
+   },
+   {
+    "title": "Find the least number of ancillas",
+    "text": "For U(1) and SU(2), then for a finite group, find the smallest ancilla system that restores universality.",
+    "kind": "theory",
+    "builds_on": [
+     "exchange2022",
+     "marvian2022"
+    ]
+   }
+  ]
+ },
+ "transversal-gates": {
+  "summary": "The proof uses only that the transversal gates form a compact group.",
+  "directions": [
+   {
+    "title": "Follow the proof with a small violation",
+    "text": "Allow the code to miss errors with a small probability and work out how close its transversal gates can come to universality.",
+    "kind": "theory",
+    "builds_on": [
+     "eastin2009"
+    ]
+   }
+  ]
+ },
+ "solovay-kitaev": {
+  "summary": "The new exponent came from two separate ideas, and each might be improved.",
+  "directions": [
+   {
+    "title": "Implement the improved algorithm",
+    "text": "Code the new method for one qubit and compare word lengths with the older algorithm at practical accuracy.",
+    "kind": "computation",
+    "builds_on": [
+     "kuperberg2023",
+     "dawson2006"
+    ]
+   },
+   {
+    "title": "Track the constants in dimension d",
+    "text": "The exponent does not depend on the dimension, but the prefactor does. Work out how, for two and three qubits.",
+    "kind": "theory",
+    "builds_on": [
+     "kuperberg2023"
+    ]
+   }
+  ]
+ },
+ "spectral-gap": {
+  "summary": "Numerical estimates of the gap are possible and would be useful now.",
+  "directions": [
+   {
+    "title": "Estimate gaps numerically",
+    "text": "Compute the averaging operator on irreducible representations of growing dimension for common one-qubit gate sets, and see whether its norm settles below 1.",
+    "kind": "computation",
+    "builds_on": [
+     "harrow2002",
+     "lps1986"
+    ]
+   },
+   {
+    "title": "Look for a slow set",
+    "text": "Choose angles that are extremely well approximated by rational numbers and measure how the gap estimate behaves.",
+    "kind": "computation",
+    "builds_on": [
+     "varju2013",
+     "bourgain2012"
+    ]
+   }
+  ]
+ },
+ "inverse-free": {
+  "summary": "The special case with Pauli gates is the place to look for the best exponent.",
+  "directions": [
+   {
+    "title": "Combine the two improvements",
+    "text": "Check which of the two ideas behind the exponent 1.44 still work when inverses are only approximate.",
+    "kind": "theory",
+    "builds_on": [
+     "kuperberg2023",
+     "invfree2026"
+    ]
+   }
+  ]
+ },
+ "clifford-t-exact": {
+  "summary": "The arithmetic is complete for this gate set. Lengths are the open part.",
+  "directions": [
+   {
+    "title": "Compare algorithmic and optimal lengths",
+    "text": "For random two-qubit unitaries over the ring, compare the circuit from the general algorithm with the shortest found by search.",
+    "kind": "computation",
+    "builds_on": [
+     "giles2013",
+     "gosset2014"
+    ]
+   }
+  ]
+ },
+ "optimal-single-qubit": {
+  "summary": "One qubit is nearly finished. The methods should now be tried on SU(4).",
+  "directions": [
+   {
+    "title": "Try the arithmetic for two qubits",
+    "text": "SU(4) covers the rotations of six-dimensional space. Set up the lattice problem for two-qubit Clifford+T circuits and test how well short circuits cover the group.",
+    "kind": "theory",
+    "builds_on": [
+     "ross2016",
+     "giles2013"
+    ]
+   },
+   {
+    "title": "Find the worst targets",
+    "text": "Map the T-count over the sphere of rotation axes at fixed accuracy and describe the gates that need the most.",
+    "kind": "computation",
+    "builds_on": [
+     "morisaki2025",
+     "parzanchevski2018"
+    ]
+   }
+  ]
+ },
+ "randomised-synthesis": {
+  "summary": "The convex geometry of the reachable channels is the natural language for the optimum.",
+  "directions": [
+   {
+    "title": "Describe the reachable channels",
+    "text": "For a fixed T-count, compute the convex hull of the available one-qubit channels and its distance to a target rotation.",
+    "kind": "computation",
+    "builds_on": [
+     "campbell2017",
+     "morisaki2025"
+    ]
+   },
+   {
+    "title": "Extend mixing to two qubits",
+    "text": "Test numerically whether the quadratic gain survives with the same number of circuits for random gates in SU(4).",
+    "kind": "computation",
+    "builds_on": [
+     "hastings2017",
+     "campbell2017"
+    ]
+   }
+  ]
+ },
+ "catalysts": {
+  "summary": "The claims are new and concrete enough to test on a small simulator.",
+  "directions": [
+   {
+    "title": "Check the θ-cache numerically",
+    "text": "Rebuild the smallest catalyst and circuit in the preprint, simulate them, and confirm the error and the return of the catalyst.",
+    "kind": "computation",
+    "builds_on": [
+     "thetacache2026"
+    ]
+   },
+   {
+    "title": "Follow errors through many uses",
+    "text": "Start with a slightly wrong catalyst and compute how the error of the thousandth rotation depends on the first.",
+    "kind": "computation",
+    "builds_on": [
+     "thetacache2026",
+     "catalyst2026"
+    ]
+   }
+  ]
+ },
+ "cnot-count": {
+  "summary": "The three-qubit case is the test for the general conjecture.",
+  "directions": [
+   {
+    "title": "Ask when counting is sharp",
+    "text": "Compute the rank of the circuit map at random angles for four qubits with the minimal number of gates, to see whether the image has full dimension.",
+    "kind": "computation",
+    "builds_on": [
+     "shende2006",
+     "threeq2026"
+    ]
+   }
+  ]
+ },
+ "three-qubit-cnots": {
+  "summary": "A topological existence proof is new in this area and deserves a careful check.",
+  "directions": [
+   {
+    "title": "Recompute the degree",
+    "text": "Repeat the computation of the degree modulo two for one 14-gate pattern with independent code.",
+    "kind": "computation",
+    "builds_on": [
+     "threeq2026"
+    ]
+   },
+   {
+    "title": "Search for 14-gate circuits",
+    "text": "Fit angles for random targets by Riemannian descent, and record how often it fails and for which targets.",
+    "kind": "computation",
+    "builds_on": [
+     "threeq2026",
+     "riemann2022"
+    ]
+   }
+  ]
+ },
+ "depth-ancillas": {
+  "summary": "The new constructions come from coding theory and from continuous variables, so there may be a simpler common reason.",
+  "directions": [
+   {
+    "title": "Work out the three-qubit case",
+    "text": "Write the linear-depth construction for n = 2 and 3 and count its depth and ancillas.",
+    "kind": "computation",
+    "builds_on": [
+     "allconst2026"
+    ]
+   },
+   {
+    "title": "Compare the two constructions",
+    "text": "List the resources of both constructions as functions of n and m, and find where each is better.",
+    "kind": "synthesis",
+    "builds_on": [
+     "allconst2026",
+     "exactopt2026",
+     "sun2023"
+    ]
+   }
+  ]
+ },
+ "t-count-unitaries": {
+  "summary": "Two improvements in a year, by different methods, suggest that the exponent is not final.",
+  "directions": [
+   {
+    "title": "Look for the next exponent",
+    "text": "The methods give 3/2, 4/3 and 5/4. Check whether iterating the ideas gives a sequence that tends to 1, and what stops it.",
+    "kind": "theory",
+    "builds_on": [
+     "tan2025",
+     "blockflat2026"
+    ]
+   },
+   {
+    "title": "Test the lower bound on structured families",
+    "text": "Compute the lower bound for unitaries built from two diagonal unitaries and one Fourier transform, where good upper bounds are available.",
+    "kind": "theory",
+    "builds_on": [
+     "gosset2024",
+     "beverland2020"
+    ]
+   }
+  ]
+ },
+ "unitary-synthesis-problem": {
+  "summary": "The first task is verification. The second is to find the least number of queries.",
+  "directions": [
+   {
+    "title": "Check the December construction",
+    "text": "Follow the linear-query scheme for two and three qubits, build the oracle explicitly and simulate the circuit.",
+    "kind": "computation",
+    "builds_on": [
+     "linearq2026"
+    ]
+   },
+   {
+    "title": "Lower bounds for few queries",
+    "text": "One query is excluded. Ask whether two adaptive queries can be excluded with the same method.",
+    "kind": "theory",
+    "builds_on": [
+     "lombardi2024",
+     "oneq2026"
+    ]
+   }
+  ]
+ },
+ "unitary-complexity": {
+  "summary": "A map of classes and known relations would help newcomers.",
+  "directions": [
+   {
+    "title": "Compare the definitions",
+    "text": "List the definitions of the unitary classes in recent papers and mark where they differ on error, garbage and ancillas.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bostanci2023",
+     "ucpspace2026",
+     "uqip2026"
+    ]
+   }
+  ]
+ },
+ "explicit-hard-unitary": {
+  "summary": "Work with restricted circuits first, where proofs are possible.",
+  "directions": [
+   {
+    "title": "Bound restricted circuits",
+    "text": "Choose a unitary with a simple description and prove a lower bound for circuits with a fixed geometry or without ancillas.",
+    "kind": "theory",
+    "builds_on": [
+     "knill1995",
+     "nielsen2006a"
+    ]
+   },
+   {
+    "title": "Relate the barrier to the classical one",
+    "text": "State precisely which classical lower bound would follow from a superpolynomial bound for an explicit unitary.",
+    "kind": "synthesis",
+    "builds_on": [
+     "ucpspace2026",
+     "aaronson2007"
+    ]
+   }
+  ]
+ },
+ "weyl-chamber": {
+  "summary": "The two volumes, one half and 84%, show that the choice of measure matters and should be explained.",
+  "directions": [
+   {
+    "title": "Draw the chamber with both measures",
+    "text": "Compute the density of gates in the tetrahedron for the invariant measure and show why perfect entanglers dominate.",
+    "kind": "computation",
+    "builds_on": [
+     "watts2013",
+     "zhang2003"
+    ]
+   },
+   {
+    "title": "Settle the equivalence classes",
+    "text": "Compute the local invariants on a fine grid of the chamber and list all pairs of points that represent the same strict class.",
+    "kind": "computation",
+    "builds_on": [
+     "kakclass2026",
+     "makhlin2002"
+    ]
+   }
+  ]
+ },
+ "nielsen-geometry": {
+  "summary": "Exact solutions are few. Each new one is a test of the whole approach.",
+  "directions": [
+   {
+    "title": "Solve the two-qubit case completely",
+    "text": "With one penalty for the nonlocal directions, compute all shortest paths in SU(4) and compare lengths with controlled-NOT counts.",
+    "kind": "computation",
+    "builds_on": [
+     "dowling2008",
+     "shende2004"
+    ]
+   },
+   {
+    "title": "Collect the exact solutions",
+    "text": "List every unitary for which the shortest path is known, with the metric and the method used.",
+    "kind": "synthesis",
+    "builds_on": [
+     "nielsen2006a",
+     "gu2008"
+    ]
+   }
+  ]
+ },
+ "metric-equivalence": {
+  "summary": "Look for the mildest metric in the class, since mild metrics have better geometry.",
+  "directions": [
+   {
+    "title": "Find the edge of the class",
+    "text": "For penalties that depend only on the number of qubits involved, find the slowest growth for which the equivalence still holds.",
+    "kind": "theory",
+    "builds_on": [
+     "brown2022",
+     "auzzi2021"
+    ]
+   }
+  ]
+ },
+ "curvature-complexity": {
+  "summary": "The inequality uses only Ricci curvature. Finer information is available and unused.",
+  "directions": [
+   {
+    "title": "Compute the curvature by degree",
+    "text": "For n up to five qubits and several penalties, compute the Ricci curvature in directions that act on one, two and more qubits.",
+    "kind": "computation",
+    "builds_on": [
+     "dowling2008",
+     "brown2023lb"
+    ]
+   },
+   {
+    "title": "Try inequalities for submanifolds",
+    "text": "Replace points by the subgroup of local gates and bound the volume of its neighbourhood, which would measure nonlocal complexity.",
+    "kind": "theory",
+    "builds_on": [
+     "brown2023lb",
+     "milnor1976"
+    ]
+   }
+  ]
+ },
+ "cut-points": {
+  "summary": "Small systems can be solved numerically, including the global minimum.",
+  "directions": [
+   {
+    "title": "Find the cut time for two and three qubits",
+    "text": "Compute the global shortest path to exp(−iHt) for random H and record when the direct path loses. Compare with the first conjugate point.",
+    "kind": "computation",
+    "builds_on": [
+     "balasubramanian2020",
+     "costfactors2026"
+    ]
+   },
+   {
+    "title": "Compare chaotic and integrable spin chains",
+    "text": "Repeat the computation for a short chain with and without an integrability-breaking field.",
+    "kind": "computation",
+    "builds_on": [
+     "balasubramanian2020"
+    ]
+   }
+  ]
+ },
+ "complexity-growth": {
+  "summary": "The dimension argument is simple and might extend to other sets of gates.",
+  "directions": [
+   {
+    "title": "Extend the dimension argument to symmetric circuits",
+    "text": "Repeat the proof for gates that conserve a charge, where not all unitaries can be reached.",
+    "kind": "theory",
+    "builds_on": [
+     "li2022",
+     "marvian2022"
+    ]
+   },
+   {
+    "title": "Allow a small error",
+    "text": "Work out how large an error the dimension argument tolerates before the bound becomes trivial.",
+    "kind": "theory",
+    "builds_on": [
+     "haferkamp2022",
+     "brandao2021"
+    ]
+   }
+  ]
+ },
+ "time-optimal": {
+  "summary": "Numerical optimal control now reaches three qubits easily and can guide proofs.",
+  "directions": [
+   {
+    "title": "Estimate the minimal time for Toffoli",
+    "text": "With Ising couplings between all pairs and free local gates, lower the total time until numerical control fails, and compare the pulse with known circuits.",
+    "kind": "computation",
+    "builds_on": [
+     "khaneja2001b",
+     "carlini2006"
+    ]
+   }
+  ]
+ },
+ "riemannian-optimisation": {
+  "summary": "The method is most useful as a tool for the synthesis questions on this map.",
+  "directions": [
+   {
+    "title": "Compare with descent in angles",
+    "text": "For random three-qubit targets and a fixed gate budget, compare success rates of descent on the group and in the angles.",
+    "kind": "computation",
+    "builds_on": [
+     "riemann2022",
+     "threeq2026"
+    ]
+   }
+  ]
+ },
+ "lie-rank": {
+  "summary": "The theorem is closed. The practical question is computation at scale.",
+  "directions": [
+   {
+    "title": "Test controllability from local data",
+    "text": "For translation-invariant chains, find the smallest length at which the Lie algebra already shows whether longer chains are controllable.",
+    "kind": "computation",
+    "builds_on": [
+     "zeier2011",
+     "wiersema2024"
+    ]
+   }
+  ]
+ },
+ "dla-classification": {
+  "summary": "The Pauli classification reduces to graphs, which suggests computer enumeration.",
+  "directions": [
+   {
+    "title": "Classify sums of two Pauli operators",
+    "text": "Enumerate the algebras generated by a few sums of two Pauli operators on up to five qubits and look for dimensions that do not occur in the Pauli list.",
+    "kind": "computation",
+    "builds_on": [
+     "aguilar2024"
+    ]
+   },
+   {
+    "title": "Look for small algebras in two dimensions",
+    "text": "Search for translation-invariant generators on a square lattice whose algebra grows only polynomially.",
+    "kind": "computation",
+    "builds_on": [
+     "wiersema2024",
+     "aguilar2024"
+    ]
+   }
+  ]
+ },
+ "barren-plateaus": {
+  "summary": "The formula is ready to be combined with the classifications of algebras.",
+  "directions": [
+   {
+    "title": "Read the variance off the classification",
+    "text": "For each of the 17 spin-chain algebras compute the predicted variance and check it numerically.",
+    "kind": "computation",
+    "builds_on": [
+     "ragone2024",
+     "wiersema2024"
+    ]
+   }
+  ]
+ },
+ "bosonic-algebras": {
+  "summary": "The criteria are algorithmic, so they can be tested directly.",
+  "directions": [
+   {
+    "title": "Test the criteria on standard models",
+    "text": "Apply the mode-matching algorithm to the Kerr oscillator, two coupled modes and an optomechanical system, and compare with known results.",
+    "kind": "computation",
+    "builds_on": [
+     "bosonic2026"
+    ]
+   }
+  ]
+ },
+ "unitary-designs": {
+  "summary": "Three independent preprints appeared within a week. Comparing them is timely.",
+  "directions": [
+   {
+    "title": "Compare the three December results",
+    "text": "Write their assumptions, error measures and bounds side by side, and mark where they overlap.",
+    "kind": "synthesis",
+    "builds_on": [
+     "designs2026",
+     "designs2026b",
+     "unstructured2026"
+    ]
+   },
+   {
+    "title": "Designs with symmetry",
+    "text": "Ask how fast random circuits with a conserved charge approach the uniform measure on what they can reach.",
+    "kind": "theory",
+    "builds_on": [
+     "marvian2022",
+     "schuster2024"
+    ]
+   }
+  ]
+ },
+ "pseudorandom-unitaries": {
+  "summary": "The link with unitary synthesis makes progress on either side useful for the other.",
+  "directions": [
+   {
+    "title": "Work out the consequences of the new synthesis claims",
+    "text": "If the positive answer to the synthesis problem holds, list which statements about pseudorandom unitaries follow and which do not.",
+    "kind": "synthesis",
+    "builds_on": [
+     "scalable2026",
+     "linearq2026",
+     "randomoracle2026"
+    ]
+   }
+  ]
+ },
+ "learning-unitaries": {
+  "summary": "Knowing the Lie algebra of a device should reduce the cost of learning it.",
+  "directions": [
+   {
+    "title": "Learn within a known subgroup",
+    "text": "If the unitary is known to lie in a group of dimension D, test whether the number of uses falls from d²/ε to D/ε.",
+    "kind": "theory",
+    "builds_on": [
+     "haah2023",
+     "wiersema2024"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where geodesics stop being shortest · Unitary operations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=cut-points">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Geometry of the unitary group</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Geometry of the unitary group</div>
+<h1>Where geodesics stop being shortest</h1>
+<p class="claim">The evolution exp(−iHt) is the shortest path to itself only up to a certain time, after which shorter paths exist.</p>
+<div class="meta-row"><span class="st st-partial"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg> Partial</span><span class="hint">Settled in some cases only.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">Walk along a great circle on a sphere. Beyond the opposite pole the path is still straight, but it is no longer the shortest. The unitary group is compact, so every evolution meets this fate. When it does depends on whether the dynamics is chaotic.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>For short times the direct path is a geodesic of minimal length, so complexity grows linearly. It fails at a conjugate point or where another geodesic becomes shorter. In the chaotic SYK model there is no local obstruction for an exponential time. In integrable examples growth stops early.</p>
+<blockquote>The linear geodesic is at least a local minimum for exponential time under the Eigenstate Complexity Hypothesis. (Abstract)</blockquote>
+<h3>How it got here</h3>
+<ol class="traj">
+<li>
+<div class="yr">2020</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Partial</div>
+<p>Conjugate points are studied in the SYK model, for chaotic and integrable cases.</p>
+<div class="src">Balasubramanian, DeCross, Kar &amp; Parrikar (2020). <a href="https://arxiv.org/abs/1905.05765" target="_blank" rel="noopener"><i>Quantum Complexity of Time Evolution with Chaotic Hamiltonians</i></a>. J. High Energ. Phys. 2020, 134 (2020)</div>
+</div></li>
+<li>
+<div class="yr">2021</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>Conjugate points are found for many qubits with gradual penalties.</p>
+<div class="src">Auzzi et al. (2021). <a href="https://arxiv.org/abs/2011.07601" target="_blank" rel="noopener"><i>Geometry of quantum complexity</i></a>. Phys. Rev. D 103, 106021 (2021)</div>
+</div></li>
+<li>
+<div class="yr">2022</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Development · Partial</div>
+<p>For large N the problem is mapped to an ideal fluid.</p>
+<div class="src">Basteiro et al. (2022). <a href="https://arxiv.org/abs/2109.01152" target="_blank" rel="noopener"><i>Quantum Complexity as Hydrodynamics</i></a>. Phys. Rev. D 106, 065016 (2022)</div>
+</div></li>
+<li>
+<div class="yr">2026</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Partial</div>
+<p>Several penalties give several families of conjugate points.</p>
+<div class="src">Ribeiro &amp; Trancanelli (2026). <a href="https://arxiv.org/abs/2606.02817" target="_blank" rel="noopener"><i>Nielsen complexity with multiple cost factors</i></a>. Phys. Rev. D 114, 085018 (2026)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>Local arguments cannot exclude a distant, shorter path. The true time at which growth ends is not proved for any chaotic model.</p>
+<p class="note"><span class="lbl">What would move it</span> A bound on global shortcuts for one interacting model would go beyond what is now possible.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">Small systems can be solved numerically, including the global minimum.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Find the cut time for two and three qubits</h3><span class=kind>Computation</span></div>
+<p>Compute the global shortest path to exp(−iHt) for random H and record when the direct path loses. Compare with the first conjugate point.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/1905.05765" target="_blank" rel="noopener">Complexity of time evolution</a> (2020); <a href="https://arxiv.org/abs/2606.02817" target="_blank" rel="noopener">Several cost factors</a> (2026)</div>
+</li>
+<li>
+<div class="dhead"><h3>Compare chaotic and integrable spin chains</h3><span class=kind>Computation</span></div>
+<p>Repeat the computation for a short chain with and without an integrability-breaking field.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/1905.05765" target="_blank" rel="noopener">Complexity of time evolution</a> (2020)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../geometry/nielsen-geometry.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Circuits as shortest paths</span><small>Geometry of the unitary group</small></a></li>
+<li><a href="../geometry/complexity-growth.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Linear growth of complexity</span><small>Geometry of the unitary group</small></a></li>
+<li><a href="../geometry/curvature-complexity.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Curvature and typical complexity</span><small>Geometry of the unitary group</small></a></li>
+<li><a href="../geometry/metric-equivalence.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Equivalence of metrics</span><small>Geometry of the unitary group</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Balasubramanian, DeCross, Kar &amp; Parrikar (2020). <a href="https://arxiv.org/abs/1905.05765" target="_blank" rel="noopener"><i>Quantum Complexity of Time Evolution with Chaotic Hamiltonians</i></a>. J. High Energ. Phys. 2020, 134 (2020)</li>
+<li>Auzzi et al. (2021). <a href="https://arxiv.org/abs/2011.07601" target="_blank" rel="noopener"><i>Geometry of quantum complexity</i></a>. Phys. Rev. D 103, 106021 (2021)</li>
+<li>Basteiro et al. (2022). <a href="https://arxiv.org/abs/2109.01152" target="_blank" rel="noopener"><i>Quantum Complexity as Hydrodynamics</i></a>. Phys. Rev. D 106, 065016 (2022)</li>
+<li>Ribeiro &amp; Trancanelli (2026). <a href="https://arxiv.org/abs/2606.02817" target="_blank" rel="noopener"><i>Nielsen complexity with multiple cost factors</i></a>. Phys. Rev. D 114, 085018 (2026)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>

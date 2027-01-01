@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three qubits: 14 gates · Unitary operations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/logo.css">
+</head>
+<body>
+
+<nav class="crumbs wrap"><a class="site-logo" href="https://quantumresearch.center/"><svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect x="10" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/><rect x="19.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="31" y="28" width="6.5" height="44" rx="3.25"/><rect x="45" y="20" width="10" height="60" rx="5" class="logo-peak"/><rect x="62.5" y="28" width="6.5" height="44" rx="3.25"/><rect x="76.5" y="35" width="4" height="30" rx="2" opacity=".6"/><rect x="87.6" y="41" width="2.4" height="18" rx="1.2" opacity=".35"/></svg><span class="logo-word"><span class="logo-name">Quantum</span> <span class="logo-sub">Research Center</span></span></a><a href="../../index.html?node=three-qubit-cnots">← Show on the map</a><a href="../index.html">All problems</a><a href="index.html">Size and depth of circuits</a></nav>
+<header class="mast wrap">
+<div class="eyebrow">Size and depth of circuits</div>
+<h1>Three qubits: 14 gates</h1>
+<p class="claim">Fourteen controlled-NOT gates should be enough for every three-qubit gate, but no explicit method reaches this number.</p>
+<div class="meta-row"><span class="st st-claimed"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Claimed</span><span class="hint">A proposal or recent result, not yet independently confirmed.</span></div>
+<nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
+</header><main class="wrap page">
+<section id="problem"><h2>The problem</h2>
+<p class="lede">For two qubits the canonical form gives the shortest circuit directly. For three there is no such form. The new argument is indirect: it treats the circuit as a map from angles to unitaries and shows, by a degree modulo two, that the map must cover the whole group.</p></section>
+<section id="known"><h2>What is known</h2>
+<p>Counting gives a lower bound of 14. A December 2026 preprint reports that 14 is a sharp worst-case bound, proved recently for two circuit patterns by topology, and gives an algorithm that uses 16. Another shows that eight steps are enough when all three pairs can interact at once.</p>
+<blockquote>The constructive upper bound is lowered to 16, and the algorithm succeeded on all 15,619 unitaries tested. (Abstract)</blockquote>
+<h3>How it got here</h3>
+<p class="path"><span class="st st-open"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg> Open</span> <span class="arr">→</span> <span class="st st-claimed"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Claimed</span></p>
+<ol class="traj">
+<li>
+<div class="yr">2004</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Three gates are shown to be enough for two qubits.</p>
+<div class="src">Vidal &amp; Dawson (2004). <a href="https://doi.org/10.1103/PhysRevA.69.010301" target="_blank" rel="noopener"><i>Universal quantum circuit for two-qubit transformations with three controlled-NOT gates</i></a>. Phys. Rev. A 69, 010301 (2004)</div>
+</div></li>
+<li>
+<div class="yr">2004</div>
+<div class="dot"></div>
+<div class="body">
+<div class="stage">Precursor</div>
+<p>Optimal two-qubit circuits are found independently.</p>
+<div class="src">Vatan &amp; Williams (2004). <a href="https://arxiv.org/abs/quant-ph/0308006" target="_blank" rel="noopener"><i>Optimal Quantum Circuits for General Two-Qubit Gates</i></a>. Phys. Rev. A 69, 032315 (2004)</div>
+</div></li>
+<li>
+<div class="yr">2004</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg></div>
+<div class="body">
+<div class="stage">Origin · Open</div>
+<p>The general method gives 20 gates for three qubits.</p>
+<div class="src">Shende, Bullock &amp; Markov (2004). <a href="https://arxiv.org/abs/quant-ph/0406176" target="_blank" rel="noopener"><i>Synthesis of Quantum Logic Circuits</i></a>. IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst. 25, 1000 (2006)</div>
+</div></li>
+<li>
+<div class="yr">2024</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--accent)" stroke-width="2.2"/></svg></div>
+<div class="body">
+<div class="stage">Development · Open</div>
+<p>The count falls to 19.</p>
+<div class="src">Krol &amp; Al-Ars (2024). <a href="https://arxiv.org/abs/2403.13692" target="_blank" rel="noopener"><i>Beyond Quantum Shannon: Circuit Construction for General n-Qubit Gates Based on Block ZXZ-Decomposition</i></a>. arXiv:2403.13692 (2024)</div>
+</div></li>
+<li>
+<div class="yr">2026</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg></div>
+<div class="body">
+<div class="stage">Development · Claimed</div>
+<p>Eight steps suffice with simultaneous couplings.</p>
+<div class="src">Zhou, Huang &amp; Liang (2026). <a href="https://arxiv.org/abs/2612.47042" target="_blank" rel="noopener"><i>Universal Exact Unitary Synthesis with Programmable Multi-Qubit Gates</i></a>. arXiv:2612.47042 (2026)</div>
+</div></li>
+<li>
+<div class="yr">2026</div>
+<div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg></div>
+<div class="body">
+<div class="stage">Where it stands · Claimed</div>
+<p>An algorithm with 16 gates is given, and the 14-gate argument is generalised.</p>
+<div class="src">Yang, Zhang, Liu &amp; Xie (2026). <a href="https://arxiv.org/abs/2612.49110" target="_blank" rel="noopener"><i>On the Problem of Three-Qubit Unitary Synthesis with CNOT Gates</i></a>. arXiv:2612.49110 (2026)</div>
+</div></li>
+</ol>
+</section>
+<section id="open"><h2>What is open</h2>
+<p>An algorithm that finds the angles of a 14-gate circuit with a guarantee is missing. The topological proof needs independent confirmation.</p>
+<p class="note"><span class="lbl">What would move it</span> A constructive proof with 14 gates would end the search for three qubits.</p>
+</section>
+<section id="directions"><h2>Research directions</h2>
+<p class="lede">A topological existence proof is new in this area and deserves a careful check.</p>
+<ol class="dirs">
+<li>
+<div class="dhead"><h3>Recompute the degree</h3><span class=kind>Computation</span></div>
+<p>Repeat the computation of the degree modulo two for one 14-gate pattern with independent code.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/2612.49110" target="_blank" rel="noopener">Three-qubit synthesis</a> (2026)</div>
+</li>
+<li>
+<div class="dhead"><h3>Search for 14-gate circuits</h3><span class=kind>Computation</span></div>
+<p>Fit angles for random targets by Riemannian descent, and record how often it fails and for which targets.</p>
+<div class="src">Start from: <a href="https://arxiv.org/abs/2612.49110" target="_blank" rel="noopener">Three-qubit synthesis</a> (2026); <a href="https://arxiv.org/abs/2202.06976" target="_blank" rel="noopener">Riemannian gradient flow</a> (2023)</div>
+</li>
+</ol>
+</section>
+<section><h2>Connected problems</h2><ul class="rel">
+<li><a href="../circuit-cost/cnot-count.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Counting two-qubit gates</span><small>Size and depth of circuits</small></a></li>
+<li><a href="../decompositions/cosine-sine.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Shannon decomposition</span><small>Decompositions</small></a></li>
+<li><a href="../decompositions/two-qubit-canonical.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--ink)"/></svg><span>Two-qubit canonical form</span><small>Decompositions</small></a></li>
+<li><a href="../decompositions/recursive-cartan.html"><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><circle r="4" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-4 A4,4 0 0 1 0,4 Z" style="fill:var(--ink)"/></svg><span>Recursive Cartan decomposition</span><small>Decompositions</small></a></li>
+</ul></section>
+<section><h2>Sources on the map</h2><ul class="srcs">
+<li>Shende, Bullock &amp; Markov (2004). <a href="https://arxiv.org/abs/quant-ph/0406176" target="_blank" rel="noopener"><i>Synthesis of Quantum Logic Circuits</i></a>. IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst. 25, 1000 (2006)</li>
+<li>Krol &amp; Al-Ars (2024). <a href="https://arxiv.org/abs/2403.13692" target="_blank" rel="noopener"><i>Beyond Quantum Shannon: Circuit Construction for General n-Qubit Gates Based on Block ZXZ-Decomposition</i></a>. arXiv:2403.13692 (2024)</li>
+<li>Zhou, Huang &amp; Liang (2026). <a href="https://arxiv.org/abs/2612.47042" target="_blank" rel="noopener"><i>Universal Exact Unitary Synthesis with Programmable Multi-Qubit Gates</i></a>. arXiv:2612.47042 (2026)</li>
+<li>Yang, Zhang, Liu &amp; Xie (2026). <a href="https://arxiv.org/abs/2612.49110" target="_blank" rel="noopener"><i>On the Problem of Three-Qubit Unitary Synthesis with CNOT Gates</i></a>. arXiv:2612.49110 (2026)</li>
+</ul></section>
+</main><footer class="wrap">Recent sources were read at the level of their abstracts; for older ones the bibliographic record was checked and the summary is from general knowledge of the literature. Reviewed in December 2026. Research directions are suggestions, not results.</footer>
+</body>
+</html>
